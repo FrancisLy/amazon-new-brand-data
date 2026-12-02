@@ -20,50 +20,82 @@ async function sendCard(token, chatId, card) {
   return response.data;
 }
 
-// 飞书单条消息内容长度上限（保守值，避免内容过长被截断）
-const MAX_CONTENT_LENGTH = 3500;
+// 单条飞书消息的安全长度上限（保守值，避免 400 超长错误）
+const MAX_MSG_CHARS = 3000;
 
 /**
- * 构建一个平台的文本块
+ * 构建一个平台的文本行（行级拆分基础）
  */
-function buildPlatformSection(platformName, result) {
+function buildPlatformLines(platformName, result) {
+  const lines = [];
+
   if (result.error) {
-    return {
-      title: `⚠️ ${platformName}`,
-      body: `**获取失败**\n${result.error}`
-    };
+    lines.push(`**⚠️ ${platformName}**`);
+    lines.push(`**获取失败**\n${result.error}`);
+    return lines;
   }
 
-  let parts = [];
+  if (result.noBaseline) {
+    lines.push(`**📊 ${platformName}**`);
+    lines.push(`⚠️ 昨日基线数据缺失，本次无法对比增量（今日共 ${result.totalToday} 个商家，已保存，明天恢复对比）`);
+    return lines;
+  }
+
+  lines.push(`**📊 ${platformName}**`);
 
   if (result.new.length > 0) {
-    const newLines = result.new.map(b => {
+    lines.push(`**今日新增 (${result.new.length}个)**`);
+    for (const b of result.new) {
       let line = `- ${b.name}`;
       // 补充平台已有的基础信息
       if (b.avgCommission > 0) line += ` | 佣金${b.avgCommission}%`;
       else if (b.avg_commission > 0) line += ` | 佣金${b.avg_commission}%`;
       if (b.activeProductCount > 0) line += ` | 产品${b.activeProductCount}`;
       else if (b.active_products_count > 0) line += ` | 产品${b.active_products_count}`;
-      return line;
-    }).join('\n');
-    parts.push(`**今日新增 (${result.new.length}个)**\n${newLines}`);
+      lines.push(line);
+    }
   }
 
   if (result.removed.length > 0) {
-    const removedLines = result.removed.map(b => `- ${b.name}`).join('\n');
-    parts.push(`**今日下架 (${result.removed.length}个)**\n${removedLines}`);
+    lines.push(`**今日下架 (${result.removed.length}个)**`);
+    for (const b of result.removed) {
+      lines.push(`- ${b.name}`);
+    }
   }
 
   if (result.new.length === 0 && result.removed.length === 0) {
-    parts.push('✅ 今日无新增/下架');
+    lines.push('✅ 今日无新增/下架');
   }
 
-  parts.push(`**总数**: ${result.totalToday} (昨日: ${result.totalYesterday})`);
+  lines.push(`**总数**: ${result.totalToday} (昨日: ${result.totalYesterday})`);
+  return lines;
+}
 
-  return {
-    title: `📊 ${platformName}`,
-    body: parts.join('\n\n')
-  };
+/**
+ * 按行拆分成多条消息的块，每块总字符数不超过 maxChars
+ * 行级拆分：即使单个平台有几千个品牌，也能拆成多条消息
+ */
+function chunkLines(lines, maxChars) {
+  const chunks = [];
+  let current = [];
+  let len = 0;
+
+  for (const line of lines) {
+    // 单行超长时硬截断（品牌名等不会这么长，仅防御）
+    const safeLine = line.length > maxChars ? line.slice(0, maxChars - 3) + '...' : line;
+
+    if (len + safeLine.length + 1 > maxChars && current.length > 0) {
+      chunks.push(current);
+      current = [];
+      len = 0;
+    }
+    current.push(safeLine);
+    len += safeLine.length + 1;
+  }
+  if (current.length > 0) {
+    chunks.push(current);
+  }
+  return chunks;
 }
 
 async function sendFeishuNotification(comparisonResults, config) {
@@ -76,78 +108,62 @@ async function sendFeishuNotification(comparisonResults, config) {
     artemisads: 'ArtemisAds'
   };
 
-  // 构建所有平台的文本块
-  const sections = [];
+  // 汇总所有平台的文本行
+  const allLines = [];
   Object.keys(comparisonResults).forEach(platform => {
     const platformName = platformNames[platform] || platform;
-    sections.push(buildPlatformSection(platformName, comparisonResults[platform]));
+    allLines.push(...buildPlatformLines(platformName, comparisonResults[platform]));
   });
+
+  // 行级拆分为多条消息
+  const messageChunks = chunkLines(allLines, MAX_MSG_CHARS);
+  console.log(`飞书消息拆分: 共 ${allLines.length} 行，${messageChunks.length} 条消息`);
 
   const token = await getTenantAccessToken(appId, appSecret);
   const dateStr = new Date().toLocaleDateString('zh-CN');
+  const total = messageChunks.length;
 
-  // 将所有内容拼接，如果超过单条消息长度限制，拆分为多条发送
-  let currentElements = [];
-  let currentLength = 0;
-
-  // 预估总消息数
-  let totalLength = 0;
-  for (const s of sections) {
-    totalLength += s.title.length + s.body.length + 10;
-  }
-  const needsSplit = totalLength > MAX_CONTENT_LENGTH;
-
-  function buildCard(elements, idx, total) {
-    const header = needsSplit
-      ? `📦 商家上新对比日报 - ${dateStr} (${idx}/${total})`
+  for (let i = 0; i < total; i++) {
+    const header = total > 1
+      ? `📦 商家上新对比日报 - ${dateStr} (${i + 1}/${total})`
       : `📦 商家上新对比日报 - ${dateStr}`;
-    return {
+
+    const card = {
       config: { wide_screen_mode: true, enable_forward: true },
       header: { title: { tag: 'plain_text', content: header } },
-      elements: elements
+      elements: [{
+        tag: 'div',
+        text: { tag: 'lark_md', content: messageChunks[i].join('\n') }
+      }]
     };
-  }
 
-  // 收集所有消息批次
-  const batches = [];
-  for (const s of sections) {
-    const sectionContent = `**${s.title}**\n\n${s.body}`;
-    const sectionLen = sectionContent.length;
-
-    // 如果当前块加入后超过限制，先保存当前批次
-    if (currentLength + sectionLen > MAX_CONTENT_LENGTH && currentElements.length > 0) {
-      batches.push(currentElements);
-      currentElements = [];
-      currentLength = 0;
-    }
-
-    currentElements.push({
-      tag: 'div',
-      text: { tag: 'lark_md', content: sectionContent }
-    });
-    currentLength += sectionLen;
-  }
-  // 最后一批
-  if (currentElements.length > 0) {
-    batches.push(currentElements);
-  }
-
-  console.log(`飞书消息拆分: 共 ${batches.length} 条消息`);
-
-  for (let i = 0; i < batches.length; i++) {
-    const card = buildCard(batches[i], i + 1, batches.length);
-    try {
-      await sendCard(token, chatId, card);
-      console.log(`飞书通知发送成功 (${i + 1}/${batches.length})`);
-      // 多条消息之间稍微间隔，避免频率限制
-      if (i < batches.length - 1) {
-        await new Promise(r => setTimeout(r, 500));
+    // 发送失败重试 1 次
+    let lastError = null;
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        await sendCard(token, chatId, card);
+        lastError = null;
+        break;
+      } catch (error) {
+        lastError = error;
+        if (attempt < 2) {
+          console.log(`飞书消息 (${i + 1}/${total}) 发送失败，重试: ${error.message}`);
+          await new Promise(r => setTimeout(r, 1000));
+        }
       }
-    } catch (error) {
-      console.error(`飞书通知发送失败 (${i + 1}/${batches.length}):`, error.message);
-      throw error;
+    }
+    if (lastError) {
+      console.error(`飞书通知发送失败 (${i + 1}/${total}):`, lastError.message);
+      throw lastError;
+    }
+
+    // 多条消息之间稍微间隔，避免频率限制
+    if (i < total - 1) {
+      await new Promise(r => setTimeout(r, 500));
     }
   }
+
+  console.log(`飞书通知全部发送成功（共 ${total} 条）`);
 }
 
 module.exports = { sendFeishuNotification };

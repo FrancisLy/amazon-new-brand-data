@@ -39,14 +39,15 @@ async function saveBrands(platform, brands, date = new Date()) {
 
 async function loadBrands(platform, dateStr) {
   const filePath = getFilePath(platform, dateStr);
-  
+
   try {
     const content = await fs.promises.readFile(filePath, 'utf-8');
     const data = JSON.parse(content);
     return data.brands || [];
   } catch (error) {
     console.log(`${platform}: 未找到 ${dateStr} 的数据文件`);
-    return [];
+    // 返回 null 表示基线数据缺失（区别于空列表），调用方据此跳过对比
+    return null;
   }
 }
 

@@ -43,7 +43,19 @@ async function runDailyTask() {
       if (result.status === 'fulfilled') {
         const todayBrands = result.value;
         const yesterdayBrands = await loadBrands(p.key, yesterdayDate);
-        comparisonResults[p.key] = compareBrands(todayBrands, yesterdayBrands);
+
+        if (yesterdayBrands === null) {
+          // 昨日基线数据缺失：不把全部商家当作新增（会导致消息超长）
+          comparisonResults[p.key] = {
+            new: [], removed: [],
+            totalToday: todayBrands.length, totalYesterday: 0,
+            noBaseline: true
+          };
+        } else {
+          comparisonResults[p.key] = compareBrands(todayBrands, yesterdayBrands);
+        }
+
+        // 无论如何都保存今日数据，保证明天可正常对比
         await saveBrands(p.key, todayBrands);
       } else {
         console.error(`${p.key} 获取失败，跳过: ${result.reason && result.reason.message}`);

@@ -36,9 +36,11 @@ jobs:
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_CHAT_ID: ${{ secrets.FEISHU_CHAT_ID }}
-        run: node -e "require('./index.js').runDailyTask().catch(e=>{console.error(e);process.exit(1);})"
+        run: node -e "require('./index.js').runDailyTask ? require('./index.js').runDailyTask().catch(e=>{console.error(e);process.exit(1);}) : null"
 
       - name: 提交并推送最新历史数据
+        # 即使任务失败（如飞书发送报错）也提交数据，防止"昨日数据缺失→全部算新增→消息超长→失败"的死循环
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
