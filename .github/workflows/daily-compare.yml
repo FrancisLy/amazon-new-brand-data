@@ -2,8 +2,8 @@ name: 每日商家上新对比
 
 on:
   schedule:
-    # UTC 00:00 = 北京时间 08:00（GitHub cron 用 UTC）
-    - cron: '0 0 * * *'
+    # 00:23 UTC = 北京时间 08:23。刻意避开整点（尤其 UTC 午夜）——GitHub Actions 高峰时段会延迟甚至跳过定时任务
+    - cron: '23 0 * * *'
   # 支持手动触发，便于验证
   workflow_dispatch:
 
