@@ -4,7 +4,15 @@ on:
   schedule:
     # 00:23 UTC = 北京时间 08:23。刻意避开整点（尤其 UTC 午夜）——GitHub Actions 高峰时段会延迟甚至跳过定时任务
     - cron: '23 0 * * *'
-  # 支持手动触发，便于验证
+  # 代码变更时自动跑一次（作为定时任务的验证/兜底）；排除 data/ 避免数据提交触发循环
+  push:
+    branches: [main]
+    paths:
+      - 'index.js'
+      - 'fetchers/**'
+      - 'utils/**'
+      - '.github/workflows/**'
+  # 支持手动触发（当前 GitHub UI 未渲染按钮，保留声明以便未来可用）
   workflow_dispatch:
 
 permissions:
