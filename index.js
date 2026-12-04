@@ -1,11 +1,13 @@
 require('dotenv').config();
 
+const fs = require('fs');
+const path = require('path');
 const schedule = require('node-schedule');
 const { fetchLevantaBrands } = require('./fetchers/levanta');
 const { fetchPartnerBoostBrands } = require('./fetchers/partnerboost');
 const { fetchWaywardBrands } = require('./fetchers/wayward');
 const { fetchArtemisAdsBrands } = require('./fetchers/artemisads');
-const { saveBrands, loadBrands, getYesterdayDate, compareBrands, cleanupOldHistory } = require('./utils/storage');
+const { saveBrands, loadBrands, getYesterdayDate, getDateString, compareBrands, cleanupOldHistory } = require('./utils/storage');
 const { sendFeishuNotification } = require('./utils/feishu');
 
 const LEVANTA_API_KEY = process.env.LEVANTA_API_KEY;
@@ -18,6 +20,15 @@ const FEISHU_APP_SECRET = process.env.FEISHU_APP_SECRET;
 const FEISHU_CHAT_ID = process.env.FEISHU_CHAT_ID;
 
 async function runDailyTask() {
+  // 防重复推送：只有当日成功推送过（成功标记存在）才跳过
+  // 用途：主备双 cron 兜底场景下避免同一天重复推送；发送失败不写标记，备任务仍会重试
+  const todayStr = getDateString();
+  const successMarker = path.join(__dirname, 'data', `.success_${todayStr}.json`);
+  if (fs.existsSync(successMarker)) {
+    console.log(`今日(${todayStr})已成功推送过，跳过本次执行`);
+    return;
+  }
+
   console.log('========== 开始执行每日商家对比任务 ==========');
   const startTime = new Date();
   console.log(`开始时间: ${startTime.toLocaleString('zh-CN')}`);
@@ -78,6 +89,15 @@ async function runDailyTask() {
       appSecret: FEISHU_APP_SECRET,
       chatId: FEISHU_CHAT_ID
     });
+
+    // 写入当日推送成功标记（随 data/ 一起提交回仓库，供同日后续触发的任务判断去重）
+    try {
+      await fs.promises.mkdir(path.join(__dirname, 'data'), { recursive: true });
+      fs.writeFileSync(successMarker, JSON.stringify({ date: todayStr, sentAt: new Date().toISOString() }));
+      console.log(`已写入当日成功标记: ${successMarker}`);
+    } catch (e) {
+      console.error('写入成功标记失败:', e.message);
+    }
 
     // 清理超过 7 天的历史数据
     await cleanupOldHistory();
