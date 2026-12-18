@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "timestamp": "2026-12-10T14:39:47.754Z",
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T05:40:34.821Z",
   "brands": [
     {
       "id": "9989",
@@ -143,7 +143,7 @@
       "name": "Acfruits",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 192,
+      "active_products_count": 191,
       "description": ""
     },
     {
@@ -351,7 +351,7 @@
       "name": "AGVEE",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 1037,
+      "active_products_count": 1047,
       "description": ""
     },
     {
@@ -422,7 +422,7 @@
       "id": "38085",
       "name": "airmornusa",
       "url": "",
-      "avg_commission": 20,
+      "avg_commission": 25,
       "active_products_count": 1,
       "description": ""
     },
@@ -699,6 +699,14 @@
       "description": ""
     },
     {
+      "id": "23225",
+      "name": "AMKE",
+      "url": "",
+      "avg_commission": 25,
+      "active_products_count": 1,
+      "description": ""
+    },
+    {
       "id": "13458",
       "name": "Amour De Moi",
       "url": "",
@@ -751,7 +759,7 @@
       "name": "ANGEL",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 28,
+      "active_products_count": 31,
       "description": ""
     },
     {
@@ -862,8 +870,8 @@
       "id": "13400",
       "name": "Antarctic Star",
       "url": "",
-      "avg_commission": 10.25,
-      "active_products_count": 602,
+      "avg_commission": 10.26,
+      "active_products_count": 600,
       "description": ""
     },
     {
@@ -959,7 +967,7 @@
       "name": "AOXJOX",
       "url": "",
       "avg_commission": 5,
-      "active_products_count": 3246,
+      "active_products_count": 3247,
       "description": ""
     },
     {
@@ -1039,14 +1047,14 @@
       "name": "AQUAZILLA",
       "url": "",
       "avg_commission": 5,
-      "active_products_count": 5,
+      "active_products_count": 3,
       "description": ""
     },
     {
       "id": "37958",
       "name": "AQuedlis",
       "url": "",
-      "avg_commission": 10,
+      "avg_commission": 10.8,
       "active_products_count": 5,
       "description": ""
     },
@@ -1111,7 +1119,7 @@
       "name": "Arkpax",
       "url": "",
       "avg_commission": 20,
-      "active_products_count": 5,
+      "active_products_count": 6,
       "description": ""
     },
     {
@@ -1959,7 +1967,7 @@
       "name": "Beetles Gel Polish",
       "url": "",
       "avg_commission": 11.07,
-      "active_products_count": 7319,
+      "active_products_count": 7318,
       "description": ""
     },
     {
@@ -2291,6 +2299,14 @@
       "description": ""
     },
     {
+      "id": "38176",
+      "name": "Biosudo",
+      "url": "",
+      "avg_commission": 50,
+      "active_products_count": 1,
+      "description": ""
+    },
+    {
       "id": "9722",
       "name": "Biotop Professional",
       "url": "",
@@ -2303,7 +2319,7 @@
       "name": "Bioworld",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 6605,
+      "active_products_count": 6607,
       "description": ""
     },
     {
@@ -2407,7 +2423,7 @@
       "name": "BlueRigger",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 2,
+      "active_products_count": 3,
       "description": ""
     },
     {
@@ -2454,8 +2470,8 @@
       "id": "13646",
       "name": "Bmrewax",
       "url": "",
-      "avg_commission": 15.34,
-      "active_products_count": 38,
+      "avg_commission": 14.63,
+      "active_products_count": 46,
       "description": ""
     },
     {
@@ -2935,7 +2951,7 @@
       "name": "CAHAYA",
       "url": "",
       "avg_commission": 20.23,
-      "active_products_count": 31,
+      "active_products_count": 30,
       "description": ""
     },
     {
@@ -2959,7 +2975,7 @@
       "name": "California Design Den",
       "url": "",
       "avg_commission": 6,
-      "active_products_count": 1384,
+      "active_products_count": 1379,
       "description": ""
     },
     {
@@ -3110,8 +3126,8 @@
       "id": "37408",
       "name": "Cbcvvaer",
       "url": "",
-      "avg_commission": 15,
-      "active_products_count": 13,
+      "avg_commission": 20,
+      "active_products_count": 21,
       "description": ""
     },
     {
@@ -3166,8 +3182,8 @@
       "id": "13660",
       "name": "CENYEDA",
       "url": "",
-      "avg_commission": 15.83,
-      "active_products_count": 6,
+      "avg_commission": 15.71,
+      "active_products_count": 7,
       "description": ""
     },
     {
@@ -3183,7 +3199,7 @@
       "name": "CGK Linens",
       "url": "",
       "avg_commission": 13.26,
-      "active_products_count": 12711,
+      "active_products_count": 12713,
       "description": ""
     },
     {
@@ -3902,15 +3918,15 @@
       "id": "13490",
       "name": "COWSAR",
       "url": "",
-      "avg_commission": 10.84,
-      "active_products_count": 386,
+      "avg_commission": 10.83,
+      "active_products_count": 387,
       "description": ""
     },
     {
       "id": "36707",
       "name": "COYZU",
       "url": "",
-      "avg_commission": 19.44,
+      "avg_commission": 19.11,
       "active_products_count": 9,
       "description": ""
     },
@@ -4111,7 +4127,7 @@
       "name": "Curvphilo",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 349,
+      "active_products_count": 350,
       "description": ""
     },
     {
@@ -4190,8 +4206,8 @@
       "id": "37192",
       "name": "CYPHERTAN",
       "url": "",
-      "avg_commission": 16.92,
-      "active_products_count": 13,
+      "avg_commission": 16.67,
+      "active_products_count": 3,
       "description": ""
     },
     {
@@ -4678,8 +4694,8 @@
       "id": "36561",
       "name": "Doctor's Recipes",
       "url": "",
-      "avg_commission": 31.41,
-      "active_products_count": 32,
+      "avg_commission": 31.61,
+      "active_products_count": 31,
       "description": ""
     },
     {
@@ -4870,8 +4886,8 @@
       "id": "13269",
       "name": "Drink ZYN",
       "url": "",
-      "avg_commission": 10.69,
-      "active_products_count": 29,
+      "avg_commission": 10.67,
+      "active_products_count": 30,
       "description": ""
     },
     {
@@ -4886,7 +4902,7 @@
       "id": "12920",
       "name": "Dr. Matthew",
       "url": "",
-      "avg_commission": 41.33,
+      "avg_commission": 42.67,
       "active_products_count": 15,
       "description": ""
     },
@@ -5000,6 +5016,14 @@
       "url": "",
       "avg_commission": 17.67,
       "active_products_count": 15,
+      "description": ""
+    },
+    {
+      "id": "38227",
+      "name": "DURATIX",
+      "url": "",
+      "avg_commission": 10,
+      "active_products_count": 4,
       "description": ""
     },
     {
@@ -5334,8 +5358,8 @@
       "id": "13542",
       "name": "Electactic",
       "url": "",
-      "avg_commission": 10.2,
-      "active_products_count": 357,
+      "avg_commission": 10.19,
+      "active_products_count": 356,
       "description": ""
     },
     {
@@ -5366,8 +5390,8 @@
       "id": "22941",
       "name": "ELEMARA",
       "url": "",
-      "avg_commission": 19.77,
-      "active_products_count": 142,
+      "avg_commission": 16.01,
+      "active_products_count": 215,
       "description": ""
     },
     {
@@ -5651,6 +5675,14 @@
       "description": ""
     },
     {
+      "id": "38251",
+      "name": "ESSGOO",
+      "url": "",
+      "avg_commission": 10,
+      "active_products_count": 8,
+      "description": ""
+    },
+    {
       "id": "36352",
       "name": "Etekcity",
       "url": "",
@@ -5678,8 +5710,8 @@
       "id": "10906",
       "name": "Etta Vita",
       "url": "",
-      "avg_commission": 28.68,
-      "active_products_count": 34,
+      "avg_commission": 29.29,
+      "active_products_count": 35,
       "description": ""
     },
     {
@@ -6603,14 +6635,6 @@
       "description": ""
     },
     {
-      "id": "37380",
-      "name": "FYALLASO",
-      "url": "",
-      "avg_commission": 10,
-      "active_products_count": 1,
-      "description": ""
-    },
-    {
       "id": "23256",
       "name": "GABRYLLY",
       "url": "",
@@ -6622,8 +6646,8 @@
       "id": "26337",
       "name": "Gaialoop",
       "url": "",
-      "avg_commission": 13.73,
-      "active_products_count": 102,
+      "avg_commission": 13.96,
+      "active_products_count": 96,
       "description": ""
     },
     {
@@ -6683,14 +6707,6 @@
       "description": ""
     },
     {
-      "id": "14831",
-      "name": "GAMENOTE",
-      "url": "",
-      "avg_commission": 17,
-      "active_products_count": 57,
-      "description": ""
-    },
-    {
       "id": "6129",
       "name": "GAOMON",
       "url": "",
@@ -6715,6 +6731,14 @@
       "description": ""
     },
     {
+      "id": "38144",
+      "name": "Garkoko",
+      "url": "",
+      "avg_commission": 14.29,
+      "active_products_count": 7,
+      "description": ""
+    },
+    {
       "id": "16297",
       "name": "GARMEE",
       "url": "",
@@ -6727,7 +6751,7 @@
       "name": "Garvee",
       "url": "",
       "avg_commission": 13.65,
-      "active_products_count": 9980,
+      "active_products_count": 9965,
       "description": ""
     },
     {
@@ -6735,7 +6759,7 @@
       "name": "Garveehome",
       "url": "",
       "avg_commission": 13.64,
-      "active_products_count": 12630,
+      "active_products_count": 12616,
       "description": ""
     },
     {
@@ -6751,7 +6775,7 @@
       "name": "GarveeTech",
       "url": "",
       "avg_commission": 13.59,
-      "active_products_count": 7742,
+      "active_products_count": 7739,
       "description": ""
     },
     {
@@ -6983,7 +7007,7 @@
       "name": "GLACIER FRESH",
       "url": "",
       "avg_commission": 19.99,
-      "active_products_count": 150,
+      "active_products_count": 152,
       "description": ""
     },
     {
@@ -7051,14 +7075,6 @@
       "description": ""
     },
     {
-      "id": "10982",
-      "name": "Glyduny",
-      "url": "",
-      "avg_commission": 10,
-      "active_products_count": 8,
-      "description": ""
-    },
-    {
       "id": "36747",
       "name": "GOBOK",
       "url": "",
@@ -7087,7 +7103,7 @@
       "name": "Gogokids",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 1281,
+      "active_products_count": 1285,
       "description": ""
     },
     {
@@ -7214,8 +7230,8 @@
       "id": "14938",
       "name": "G-Promise",
       "url": "",
-      "avg_commission": 20.63,
-      "active_products_count": 328,
+      "avg_commission": 20.66,
+      "active_products_count": 334,
       "description": ""
     },
     {
@@ -7415,7 +7431,7 @@
       "name": "Hadley Designs",
       "url": "",
       "avg_commission": 15.06,
-      "active_products_count": 2429,
+      "active_products_count": 2428,
       "description": ""
     },
     {
@@ -7472,14 +7488,6 @@
       "url": "",
       "avg_commission": 38.91,
       "active_products_count": 69,
-      "description": ""
-    },
-    {
-      "id": "12207",
-      "name": "Hank and Roy LLC",
-      "url": "",
-      "avg_commission": 15.83,
-      "active_products_count": 12,
       "description": ""
     },
     {
@@ -7743,7 +7751,7 @@
       "name": "HEBE RUGS",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 755,
+      "active_products_count": 754,
       "description": ""
     },
     {
@@ -7875,6 +7883,14 @@
       "description": ""
     },
     {
+      "id": "38178",
+      "name": "HGKCHQO",
+      "url": "",
+      "avg_commission": 10,
+      "active_products_count": 3,
+      "description": ""
+    },
+    {
       "id": "9355",
       "name": "Hicuper",
       "url": "",
@@ -7886,8 +7902,8 @@
       "id": "37648",
       "name": "Hieasy Home",
       "url": "",
-      "avg_commission": 13,
-      "active_products_count": 35,
+      "avg_commission": 12.28,
+      "active_products_count": 46,
       "description": ""
     },
     {
@@ -7950,8 +7966,8 @@
       "id": "38007",
       "name": "Hi-Spec",
       "url": "",
-      "avg_commission": 10,
-      "active_products_count": 21,
+      "avg_commission": 15,
+      "active_products_count": 22,
       "description": ""
     },
     {
@@ -8070,8 +8086,8 @@
       "id": "38004",
       "name": "Hollywood Racks",
       "url": "",
-      "avg_commission": 10,
-      "active_products_count": 24,
+      "avg_commission": 15,
+      "active_products_count": 44,
       "description": ""
     },
     {
@@ -8487,7 +8503,7 @@
       "name": "IDEALHOUSE",
       "url": "",
       "avg_commission": 13.08,
-      "active_products_count": 25,
+      "active_products_count": 26,
       "description": ""
     },
     {
@@ -8711,7 +8727,7 @@
       "name": "Inglesina",
       "url": "",
       "avg_commission": 20,
-      "active_products_count": 9,
+      "active_products_count": 8,
       "description": ""
     },
     {
@@ -8734,8 +8750,8 @@
       "id": "36563",
       "name": "Innate Vitality",
       "url": "",
-      "avg_commission": 30.38,
-      "active_products_count": 26,
+      "avg_commission": 32,
+      "active_products_count": 25,
       "description": ""
     },
     {
@@ -8743,7 +8759,7 @@
       "name": "Inner Brightness",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 60,
+      "active_products_count": 59,
       "description": ""
     },
     {
@@ -8758,7 +8774,7 @@
       "id": "38159",
       "name": "Inspector Crumb",
       "url": "",
-      "avg_commission": 15,
+      "avg_commission": 20,
       "active_products_count": 1,
       "description": ""
     },
@@ -8939,11 +8955,19 @@
       "description": ""
     },
     {
+      "id": "19955",
+      "name": "Jade Leaf Matcha",
+      "url": "",
+      "avg_commission": 10,
+      "active_products_count": 47,
+      "description": ""
+    },
+    {
       "id": "13709",
       "name": "Jalan",
       "url": "",
-      "avg_commission": 16.29,
-      "active_products_count": 7,
+      "avg_commission": 17,
+      "active_products_count": 8,
       "description": ""
     },
     {
@@ -9023,7 +9047,7 @@
       "name": "Jeff's Barbershop",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 2,
+      "active_products_count": 3,
       "description": ""
     },
     {
@@ -9095,7 +9119,7 @@
       "name": "JiAmy",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 3630,
+      "active_products_count": 3632,
       "description": ""
     },
     {
@@ -9143,7 +9167,7 @@
       "name": "Jinx",
       "url": "",
       "avg_commission": 20,
-      "active_products_count": 59,
+      "active_products_count": 53,
       "description": ""
     },
     {
@@ -9231,7 +9255,7 @@
       "name": "JOEY'Z",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 268,
+      "active_products_count": 270,
       "description": ""
     },
     {
@@ -9239,7 +9263,7 @@
       "name": "John Friend Publishing",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 58,
+      "active_products_count": 61,
       "description": ""
     },
     {
@@ -9286,8 +9310,8 @@
       "id": "14849",
       "name": "Joycat",
       "url": "",
-      "avg_commission": 18.9,
-      "active_products_count": 198,
+      "avg_commission": 18.88,
+      "active_products_count": 196,
       "description": ""
     },
     {
@@ -9342,8 +9366,8 @@
       "id": "17010",
       "name": "JSAUX",
       "url": "",
-      "avg_commission": 15,
-      "active_products_count": 945,
+      "avg_commission": 16.69,
+      "active_products_count": 1025,
       "description": ""
     },
     {
@@ -9686,8 +9710,8 @@
       "id": "38051",
       "name": "KESIHAN",
       "url": "",
-      "avg_commission": 15,
-      "active_products_count": 629,
+      "avg_commission": 14.57,
+      "active_products_count": 1713,
       "description": ""
     },
     {
@@ -9830,8 +9854,8 @@
       "id": "13778",
       "name": "Kismile",
       "url": "",
-      "avg_commission": 10.23,
-      "active_products_count": 502,
+      "avg_commission": 10.22,
+      "active_products_count": 503,
       "description": ""
     },
     {
@@ -9880,14 +9904,6 @@
       "url": "",
       "avg_commission": 10,
       "active_products_count": 65,
-      "description": ""
-    },
-    {
-      "id": "37281",
-      "name": "Klivvio",
-      "url": "",
-      "avg_commission": 10,
-      "active_products_count": 3,
       "description": ""
     },
     {
@@ -10000,6 +10016,22 @@
       "url": "",
       "avg_commission": 10.65,
       "active_products_count": 31,
+      "description": ""
+    },
+    {
+      "id": "19863",
+      "name": "KOOLABABY",
+      "url": "",
+      "avg_commission": 10,
+      "active_products_count": 7,
+      "description": ""
+    },
+    {
+      "id": "19865",
+      "name": "KoolerThings",
+      "url": "",
+      "avg_commission": 10,
+      "active_products_count": 3,
       "description": ""
     },
     {
@@ -10223,7 +10255,7 @@
       "name": "LaserPecker",
       "url": "",
       "avg_commission": 14,
-      "active_products_count": 9,
+      "active_products_count": 10,
       "description": ""
     },
     {
@@ -10495,7 +10527,7 @@
       "name": "Lifepro",
       "url": "",
       "avg_commission": 10.3,
-      "active_products_count": 187,
+      "active_products_count": 189,
       "description": ""
     },
     {
@@ -10663,7 +10695,7 @@
       "name": "LISEN",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 188,
+      "active_products_count": 186,
       "description": ""
     },
     {
@@ -10878,7 +10910,7 @@
       "id": "38158",
       "name": "Love + Chew",
       "url": "",
-      "avg_commission": 15,
+      "avg_commission": 20,
       "active_products_count": 9,
       "description": ""
     },
@@ -11311,7 +11343,7 @@
       "name": "MAREE",
       "url": "",
       "avg_commission": 19.42,
-      "active_products_count": 232,
+      "active_products_count": 231,
       "description": ""
     },
     {
@@ -11403,6 +11435,14 @@
       "description": ""
     },
     {
+      "id": "38098",
+      "name": "Matiks",
+      "url": "",
+      "avg_commission": 13.75,
+      "active_products_count": 4,
+      "description": ""
+    },
+    {
       "id": "15047",
       "name": "Matsato",
       "url": "",
@@ -11478,8 +11518,8 @@
       "id": "23182",
       "name": "Maypug",
       "url": "",
-      "avg_commission": 22.75,
-      "active_products_count": 4,
+      "avg_commission": 23.2,
+      "active_products_count": 5,
       "description": ""
     },
     {
@@ -11503,7 +11543,7 @@
       "name": "McAuley Labels",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 168,
+      "active_products_count": 169,
       "description": ""
     },
     {
@@ -11694,7 +11734,7 @@
       "id": "14450",
       "name": "MESMOS",
       "url": "",
-      "avg_commission": 30,
+      "avg_commission": 15,
       "active_products_count": 136,
       "description": ""
     },
@@ -11790,8 +11830,8 @@
       "id": "12486",
       "name": "MIKO",
       "url": "",
-      "avg_commission": 13.33,
-      "active_products_count": 6,
+      "avg_commission": 14.29,
+      "active_products_count": 7,
       "description": ""
     },
     {
@@ -11967,7 +12007,7 @@
       "name": "MODERN ART SUPPLIES A PRODUCT OF SMARTVISION CO",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 3,
+      "active_products_count": 4,
       "description": ""
     },
     {
@@ -12015,7 +12055,7 @@
       "name": "Momcozy",
       "url": "",
       "avg_commission": 12.16,
-      "active_products_count": 416,
+      "active_products_count": 418,
       "description": ""
     },
     {
@@ -12048,14 +12088,6 @@
       "url": "",
       "avg_commission": 10,
       "active_products_count": 6,
-      "description": ""
-    },
-    {
-      "id": "37138",
-      "name": "MONEGASQUE",
-      "url": "",
-      "avg_commission": 24.89,
-      "active_products_count": 45,
       "description": ""
     },
     {
@@ -12523,6 +12555,14 @@
       "description": ""
     },
     {
+      "id": "38113",
+      "name": "Navimow",
+      "url": "",
+      "avg_commission": 10,
+      "active_products_count": 4,
+      "description": ""
+    },
+    {
       "id": "10627",
       "name": "NCL (Natural Cure Labs)",
       "url": "",
@@ -12902,8 +12942,8 @@
       "id": "13721",
       "name": "Nodfens",
       "url": "",
-      "avg_commission": 18.71,
-      "active_products_count": 21,
+      "avg_commission": 17.26,
+      "active_products_count": 27,
       "description": ""
     },
     {
@@ -12944,14 +12984,6 @@
       "url": "",
       "avg_commission": 21.67,
       "active_products_count": 6,
-      "description": ""
-    },
-    {
-      "id": "36339",
-      "name": "Nopaben",
-      "url": "",
-      "avg_commission": 15,
-      "active_products_count": 134,
       "description": ""
     },
     {
@@ -13142,8 +13174,8 @@
       "id": "38016",
       "name": "Nutritionn",
       "url": "",
-      "avg_commission": 25,
-      "active_products_count": 3,
+      "avg_commission": 40,
+      "active_products_count": 4,
       "description": ""
     },
     {
@@ -13183,7 +13215,7 @@
       "name": "Nuzzle",
       "url": "",
       "avg_commission": 20,
-      "active_products_count": 1,
+      "active_products_count": 31,
       "description": ""
     },
     {
@@ -13214,8 +13246,8 @@
       "id": "9747",
       "name": "Oaktiv",
       "url": "",
-      "avg_commission": 13.29,
-      "active_products_count": 7,
+      "avg_commission": 13.33,
+      "active_products_count": 6,
       "description": ""
     },
     {
@@ -13262,8 +13294,8 @@
       "id": "17523",
       "name": "OGERY",
       "url": "",
-      "avg_commission": 18.89,
-      "active_products_count": 93,
+      "avg_commission": 18.92,
+      "active_products_count": 95,
       "description": ""
     },
     {
@@ -13392,6 +13424,14 @@
       "url": "",
       "avg_commission": 20,
       "active_products_count": 9,
+      "description": ""
+    },
+    {
+      "id": "38204",
+      "name": "One Earth Health",
+      "url": "",
+      "avg_commission": 30,
+      "active_products_count": 1,
       "description": ""
     },
     {
@@ -13855,7 +13895,7 @@
       "name": "PawFurEver",
       "url": "",
       "avg_commission": 12,
-      "active_products_count": 284,
+      "active_products_count": 12,
       "description": ""
     },
     {
@@ -13947,6 +13987,14 @@
       "description": ""
     },
     {
+      "id": "38177",
+      "name": "PEPAX",
+      "url": "",
+      "avg_commission": 34,
+      "active_products_count": 5,
+      "description": ""
+    },
+    {
       "id": "15660",
       "name": "PerEleGD",
       "url": "",
@@ -14014,8 +14062,8 @@
       "id": "9783",
       "name": "PetCove (Culvani copy)",
       "url": "",
-      "avg_commission": 17.33,
-      "active_products_count": 9,
+      "avg_commission": 15.86,
+      "active_products_count": 7,
       "description": ""
     },
     {
@@ -14319,7 +14367,7 @@
       "name": "Plum Beauty",
       "url": "",
       "avg_commission": 25,
-      "active_products_count": 2,
+      "active_products_count": 3,
       "description": ""
     },
     {
@@ -14367,7 +14415,7 @@
       "name": "PMD Beauty",
       "url": "",
       "avg_commission": 10.16,
-      "active_products_count": 127,
+      "active_products_count": 125,
       "description": ""
     },
     {
@@ -14791,7 +14839,7 @@
       "name": "PUREPEBRIX",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 5,
+      "active_products_count": 6,
       "description": ""
     },
     {
@@ -15030,8 +15078,8 @@
       "id": "13733",
       "name": "Racgrul",
       "url": "",
-      "avg_commission": 17.35,
-      "active_products_count": 34,
+      "avg_commission": 17.14,
+      "active_products_count": 35,
       "description": ""
     },
     {
@@ -15462,8 +15510,8 @@
       "id": "26243",
       "name": "Roborock",
       "url": "",
-      "avg_commission": 14.12,
-      "active_products_count": 89,
+      "avg_commission": 14.11,
+      "active_products_count": 90,
       "description": ""
     },
     {
@@ -15607,7 +15655,7 @@
       "name": "ROOHUA",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 7,
+      "active_products_count": 1,
       "description": ""
     },
     {
@@ -16183,7 +16231,7 @@
       "name": "SEALIGHT",
       "url": "",
       "avg_commission": 12.01,
-      "active_products_count": 323,
+      "active_products_count": 325,
       "description": ""
     },
     {
@@ -16198,7 +16246,7 @@
       "id": "11726",
       "name": "Seebeellar",
       "url": "",
-      "avg_commission": 21.67,
+      "avg_commission": 23.33,
       "active_products_count": 3,
       "description": ""
     },
@@ -16254,8 +16302,8 @@
       "id": "13745",
       "name": "Seopri",
       "url": "",
-      "avg_commission": 15,
-      "active_products_count": 2,
+      "avg_commission": 12.5,
+      "active_products_count": 4,
       "description": ""
     },
     {
@@ -16339,14 +16387,6 @@
       "description": ""
     },
     {
-      "id": "23789",
-      "name": "ShadowGPS",
-      "url": "",
-      "avg_commission": 15,
-      "active_products_count": 7,
-      "description": ""
-    },
-    {
       "id": "16234",
       "name": "Shaeva",
       "url": "",
@@ -16422,8 +16462,8 @@
       "id": "36986",
       "name": "Shenzhen Shawshank Technology Co., Ltd.",
       "url": "",
-      "avg_commission": 19.99,
-      "active_products_count": 490,
+      "avg_commission": 19.98,
+      "active_products_count": 491,
       "description": ""
     },
     {
@@ -16499,14 +16539,6 @@
       "description": ""
     },
     {
-      "id": "36527",
-      "name": "SHOP·AIR",
-      "url": "",
-      "avg_commission": 10,
-      "active_products_count": 1,
-      "description": ""
-    },
-    {
       "id": "8088",
       "name": "SHOPBEDDING",
       "url": "",
@@ -16519,15 +16551,15 @@
       "name": "Shop-Vac",
       "url": "",
       "avg_commission": 7.01,
-      "active_products_count": 195,
+      "active_products_count": 188,
       "description": ""
     },
     {
       "id": "12946",
       "name": "SHORE RESIN",
       "url": "",
-      "avg_commission": 13.79,
-      "active_products_count": 29,
+      "avg_commission": 13.57,
+      "active_products_count": 28,
       "description": ""
     },
     {
@@ -16790,8 +16822,8 @@
       "id": "101",
       "name": "SKSOYT",
       "url": "",
-      "avg_commission": 17.51,
-      "active_products_count": 39,
+      "avg_commission": 16.81,
+      "active_products_count": 42,
       "description": ""
     },
     {
@@ -16904,14 +16936,6 @@
       "url": "",
       "avg_commission": 17.22,
       "active_products_count": 76,
-      "description": ""
-    },
-    {
-      "id": "11541",
-      "name": "SMISEACOW",
-      "url": "",
-      "avg_commission": 10,
-      "active_products_count": 2,
       "description": ""
     },
     {
@@ -17312,6 +17336,14 @@
       "url": "",
       "avg_commission": 25,
       "active_products_count": 2,
+      "description": ""
+    },
+    {
+      "id": "38239",
+      "name": "STEADIA",
+      "url": "",
+      "avg_commission": 20,
+      "active_products_count": 3,
       "description": ""
     },
     {
@@ -17823,7 +17855,7 @@
       "name": "SuydanBox",
       "url": "",
       "avg_commission": 20.56,
-      "active_products_count": 872,
+      "active_products_count": 879,
       "description": ""
     },
     {
@@ -18013,14 +18045,6 @@
     {
       "id": "14131",
       "name": "Tailulu",
-      "url": "",
-      "avg_commission": 10,
-      "active_products_count": 1,
-      "description": ""
-    },
-    {
-      "id": "37382",
-      "name": "Taiofan",
       "url": "",
       "avg_commission": 10,
       "active_products_count": 1,
@@ -18438,8 +18462,8 @@
       "id": "10922",
       "name": "THERUN US Direct (TheRun)",
       "url": "",
-      "avg_commission": 19.82,
-      "active_products_count": 33,
+      "avg_commission": 16.13,
+      "active_products_count": 8,
       "description": ""
     },
     {
@@ -18512,14 +18536,6 @@
       "url": "",
       "avg_commission": 15,
       "active_products_count": 5,
-      "description": ""
-    },
-    {
-      "id": "11557",
-      "name": "TJICHIHEAT",
-      "url": "",
-      "avg_commission": 10,
-      "active_products_count": 4,
       "description": ""
     },
     {
@@ -18614,8 +18630,8 @@
       "id": "24065",
       "name": "TONGATE",
       "url": "",
-      "avg_commission": 17.13,
-      "active_products_count": 407,
+      "avg_commission": 17.16,
+      "active_products_count": 408,
       "description": ""
     },
     {
@@ -18638,8 +18654,8 @@
       "id": "38145",
       "name": "TOOLMAYS",
       "url": "",
-      "avg_commission": 10.21,
-      "active_products_count": 96,
+      "avg_commission": 15,
+      "active_products_count": 121,
       "description": ""
     },
     {
@@ -18736,6 +18752,14 @@
       "url": "",
       "avg_commission": 20,
       "active_products_count": 5,
+      "description": ""
+    },
+    {
+      "id": "38210",
+      "name": "Tranquility",
+      "url": "",
+      "avg_commission": 50,
+      "active_products_count": 1,
       "description": ""
     },
     {
@@ -18846,8 +18870,8 @@
       "id": "11442",
       "name": "True Fresh",
       "url": "",
-      "avg_commission": 12.73,
-      "active_products_count": 11,
+      "avg_commission": 11.67,
+      "active_products_count": 18,
       "description": ""
     },
     {
@@ -18950,8 +18974,8 @@
       "id": "8722",
       "name": "TubShroom",
       "url": "",
-      "avg_commission": 15.83,
-      "active_products_count": 24,
+      "avg_commission": 16.2,
+      "active_products_count": 25,
       "description": ""
     },
     {
@@ -19446,7 +19470,7 @@
       "id": "37710",
       "name": "VDIAGTOOL",
       "url": "",
-      "avg_commission": 18.64,
+      "avg_commission": 20.23,
       "active_products_count": 56,
       "description": ""
     },
@@ -19695,7 +19719,7 @@
       "name": "Vimerson Health",
       "url": "",
       "avg_commission": 35,
-      "active_products_count": 36,
+      "active_products_count": 37,
       "description": ""
     },
     {
@@ -19726,8 +19750,8 @@
       "id": "37796",
       "name": "Viomi",
       "url": "",
-      "avg_commission": 21.29,
-      "active_products_count": 7,
+      "avg_commission": 19,
+      "active_products_count": 5,
       "description": ""
     },
     {
@@ -20110,8 +20134,8 @@
       "id": "17053",
       "name": "Waterdrop",
       "url": "",
-      "avg_commission": 16.57,
-      "active_products_count": 223,
+      "avg_commission": 16.58,
+      "active_products_count": 226,
       "description": ""
     },
     {
@@ -20331,14 +20355,6 @@
       "description": ""
     },
     {
-      "id": "37061",
-      "name": "WHWSWB",
-      "url": "",
-      "avg_commission": 23.33,
-      "active_products_count": 3,
-      "description": ""
-    },
-    {
       "id": "16643",
       "name": "Wiftrebbian",
       "url": "",
@@ -20403,6 +20419,14 @@
       "description": ""
     },
     {
+      "id": "38165",
+      "name": "Winston & Olive",
+      "url": "",
+      "avg_commission": 11.15,
+      "active_products_count": 26,
+      "description": ""
+    },
+    {
       "id": "36758",
       "name": "WIRNENPD",
       "url": "",
@@ -20463,7 +20487,7 @@
       "name": "WLIVE",
       "url": "",
       "avg_commission": 7.01,
-      "active_products_count": 390,
+      "active_products_count": 392,
       "description": ""
     },
     {
@@ -20471,7 +20495,7 @@
       "name": "WLXARSU",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 269,
+      "active_products_count": 317,
       "description": ""
     },
     {
@@ -20607,7 +20631,7 @@
       "name": "WYZE",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 56,
+      "active_products_count": 51,
       "description": ""
     },
     {
@@ -20638,8 +20662,8 @@
       "id": "11871",
       "name": "Xgody",
       "url": "",
-      "avg_commission": 15,
-      "active_products_count": 3,
+      "avg_commission": 12.6,
+      "active_products_count": 5,
       "description": ""
     },
     {
@@ -20686,16 +20710,16 @@
       "id": "37695",
       "name": "Xtool online",
       "url": "",
-      "avg_commission": 16.94,
-      "active_products_count": 85,
+      "avg_commission": 16.83,
+      "active_products_count": 98,
       "description": ""
     },
     {
       "id": "14140",
       "name": "XTU Cam",
       "url": "",
-      "avg_commission": 13.83,
-      "active_products_count": 35,
+      "avg_commission": 13.72,
+      "active_products_count": 36,
       "description": ""
     },
     {
@@ -20767,7 +20791,7 @@
       "name": "Yamaziot",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 512,
+      "active_products_count": 511,
       "description": ""
     },
     {
@@ -20934,8 +20958,8 @@
       "id": "37106",
       "name": "YOXSPD",
       "url": "",
-      "avg_commission": 20,
-      "active_products_count": 4,
+      "avg_commission": 10,
+      "active_products_count": 2,
       "description": ""
     },
     {
@@ -20966,8 +20990,8 @@
       "id": "5668",
       "name": "YTD",
       "url": "",
-      "avg_commission": 15.56,
-      "active_products_count": 275,
+      "avg_commission": 16.03,
+      "active_products_count": 291,
       "description": ""
     },
     {
@@ -21014,7 +21038,7 @@
       "id": "37959",
       "name": "YUSMEE",
       "url": "",
-      "avg_commission": 40,
+      "avg_commission": 20,
       "active_products_count": 1,
       "description": ""
     },
@@ -21046,8 +21070,8 @@
       "id": "13992",
       "name": "ZAFRO",
       "url": "",
-      "avg_commission": 11.25,
-      "active_products_count": 130,
+      "avg_commission": 11.42,
+      "active_products_count": 132,
       "description": ""
     },
     {
@@ -21243,6 +21267,14 @@
       "description": ""
     },
     {
+      "id": "38167",
+      "name": "Zmodo Pro",
+      "url": "",
+      "avg_commission": 11.82,
+      "active_products_count": 11,
+      "description": ""
+    },
+    {
       "id": "13158",
       "name": "ZoCCee",
       "url": "",
@@ -21263,7 +21295,7 @@
       "name": "ZONBBEE",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 1156,
+      "active_products_count": 1155,
       "description": ""
     },
     {
