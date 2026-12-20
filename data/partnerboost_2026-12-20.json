@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "timestamp": "2026-12-12T14:58:09.019Z",
+  "date": "2026-12-20",
+  "timestamp": "2026-12-20T05:22:06.832Z",
   "brands": [
     {
       "id": "88868",
@@ -46,6 +46,22 @@
       "id": "90398",
       "name": "MOMIRA",
       "url": "https://www.amazon.com/stores/MOMIRA/page/402866F3-CBD1-48FD-82CB-B51E57658612",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "90494",
+      "name": "Omnpak",
+      "url": "https://www.amazon.com/stores/OMNPAK/page/CD65E271-2CD8-4C9B-B3C2-5F3CA006753C",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "90496",
+      "name": "omnpak",
+      "url": "https://www.amazon.de/stores/Omnpak/page/65DBB50B-BC95-4CB6-BBFD-26AA057F6685",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -134,6 +150,22 @@
       "id": "93976",
       "name": "CELKUSER",
       "url": "https://www.amazon.com/stores/Celkuser/page/36DA2272-939D-4027-856E-298BEB4B9542",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "94071",
+      "name": "omnpak",
+      "url": "https://www.amazon.co.uk/stores/page/311B2B2C-14F5-4A18-8A86-FDEBC70AA847",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "94161",
+      "name": "omnpak",
+      "url": "https://www.amazon.es/omnpak",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -3531,14 +3563,6 @@
       "product_count": 0
     },
     {
-      "id": "105473",
-      "name": "Maleoruigy",
-      "url": "https://www.amazon.com/s",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
       "id": "105480",
       "name": "EIGSHOW IT",
       "url": "https://www.amazon.it/stores/EIGSHOW/page/CA9D15E0-3F5F-4566-8F9F-BEA2574D2345",
@@ -3819,14 +3843,6 @@
       "product_count": 0
     },
     {
-      "id": "105854",
-      "name": "sdnxvu",
-      "url": "https://www.amazon.com/stores/page/9CED6AE1-F656-41C3-B940-D14705D2C050",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
       "id": "105855",
       "name": "Lovelyshop",
       "url": "https://www.amazon.com/s",
@@ -3958,14 +3974,6 @@
       "id": "106734",
       "name": "SD",
       "url": "https://www.amazon.com/sp",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
-      "id": "106737",
-      "name": "Ivtivfu",
-      "url": "https://www.amazon.com/stores/page/D022072C-036A-44F1-8295-4BDF66C37E02",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -7899,14 +7907,6 @@
       "product_count": 0
     },
     {
-      "id": "136632",
-      "name": "KIWIHOME US",
-      "url": "https://www.amazon.com/stores/page/C0AF786B-FF5E-41E8-BD9D-3E5836819F33",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
       "id": "136637",
       "name": "Dreame CA",
       "url": "https://www.amazon.ca/stores/page/0F5F22B8-D663-4953-9F8D-33AC14526E3B",
@@ -11107,14 +11107,6 @@
       "product_count": 0
     },
     {
-      "id": "137590",
-      "name": "omadoto us",
-      "url": "https://www.amazon.com/stores/page/8FBD8322-0A13-4CE6-AAC2-3BEDE48F6C1A",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
       "id": "137591",
       "name": "BezBezz",
       "url": "https://www.amazon.com/stores/page/E7531FCB-D114-467E-A9DA-CF58FA9438B3",
@@ -11190,14 +11182,6 @@
       "id": "137603",
       "name": "CHIGEE-AKEEYO",
       "url": "https://www.amazon.com/stores/CHIGEE/page/3293F97B-E28E-47CA-8890-0395F80EB8FB",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
-      "id": "137604",
-      "name": "omadoto uk",
-      "url": "https://www.amazon.co.uk/stores/page/93148BCD-056D-4A59-BC8D-3EF358BAD4B4",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -14988,7 +14972,7 @@
     },
     {
       "id": "138625",
-      "name": "HYANGLUX",
+      "name": "OMLITE",
       "url": "https://www.amazon.com/s?me=AK3BAP4GNC8LX&marketplaceID=ATVPDKIKX0DER",
       "category": "",
       "commission_rate": "",
@@ -21555,22 +21539,6 @@
       "product_count": 0
     },
     {
-      "id": "140350",
-      "name": "MOHOMO",
-      "url": "https://www.amazon.com/stores/CORDLESSVACUUMCLEANER/page/9B1CA7F8-67B9-44D2-9B9E-6DECDC7F7E64?lp_asin=B0F21GQ1DG&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
-      "id": "140351",
-      "name": "DelArk",
-      "url": "https://www.amazon.com/stores/DelArk/page/9AFA3601-A9BB-4AB7-8ABF-17AD5584473D?lp_asin=B0FN3WN71M&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
       "id": "140352",
       "name": "EliteSet",
       "url": "https://www.amazon.com/stores/TheBeautyofRusticRefined/page/DD4E3354-4A06-4D57-A7F5-56E8F6D06CD1?",
@@ -24260,7 +24228,7 @@
     },
     {
       "id": "140992",
-      "name": "SwithBot DE",
+      "name": "SwitchBot DE",
       "url": "https://www.amazon.de/stores/SwitchBot/page/57699B62-5358-42CC-89E6-6466B22CF5E6",
       "category": "",
       "commission_rate": "",
@@ -25555,6 +25523,14 @@
       "product_count": 0
     },
     {
+      "id": "141332",
+      "name": "ZELOID",
+      "url": "https://www.amazon.com/stores/ZELOID/page/",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
       "id": "141333",
       "name": "JusArt",
       "url": "https://www.amazon.com/stores/JusArt%7CCreativeArtSupplies/page/EDBF1F3C-13BB-40C8-A18C-558FC1CBF3BA",
@@ -25630,6 +25606,14 @@
       "id": "141343",
       "name": "MACTING",
       "url": "https://www.amazon.com/stores/MACTING/page/48CD7D42-7F16-4DE3-8C1C-1DA3A2595ABB",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141348",
+      "name": "LUEBONA",
+      "url": "https://www.amazon.com/stores/LUEBONA/page/E27BFEDF-E104-4318-A7B6-7690B4D1097A?lp_asin=B0FXDLGXTZ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -26357,7 +26341,7 @@
     {
       "id": "141551",
       "name": "Smatree",
-      "url": "https://www.amazon.com/stores/page/3183B096-3C4C-478B-A632-BB4A9FA2DCA5",
+      "url": "https://www.amazon.com/stores/Smatree/page/3183B096-3C4C-478B-A632-BB4A9FA2DCA5",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -26435,6 +26419,14 @@
       "product_count": 0
     },
     {
+      "id": "141576",
+      "name": "Marmor-US",
+      "url": "https://www.amazon.com/stores/Marmor/page/1B2B4341-A34B-47A4-A746-04BFBE008AC3",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
       "id": "141577",
       "name": "Marmor--AmazonDE",
       "url": "https://www.amazon.de/stores/Marmor/page/BDE2817C-2B2D-404E-95BC-71258BE6C94F",
@@ -26446,6 +26438,14 @@
       "id": "141578",
       "name": "THXSILK 3",
       "url": "https://www.amazon.com/stores/THXSILK/page/51D25D20-4613-4FE6-9958-DA8E70663B37?lp_asin=B0HCMZFT8T&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141580",
+      "name": "Marmor--AmazonUK",
+      "url": "https://www.amazon.co.uk/stores/Marmor/page/BC304143-DEE7-4E6B-8082-B0ADF61F7D34",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -26547,6 +26547,22 @@
       "product_count": 0
     },
     {
+      "id": "141612",
+      "name": "RIDERNAV-CHIGEE-AKEEYO IT",
+      "url": "https://www.amazon.it/stores/Ridernav/page/45F850FE-3FCA-4ADB-9460-F71C81A96818",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141625",
+      "name": "Anyking",
+      "url": "https://www.amazon.com/stores/AnykingOfficial/page/6E88A3C7-FAEA-46BA-92FE-78B580F52232",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
       "id": "141627",
       "name": "HENGKU",
       "url": "https://www.amazon.com/s?me=AEVVN6R9ZWSNO&marketplaceID=ATVPDKIKX0DER",
@@ -26558,6 +26574,14 @@
       "id": "141631",
       "name": "Eachope",
       "url": "https://www.amazon.com/stores/EACHOPE/page/743AC505-3110-44C7-A5F5-B44A2533C35E",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141632",
+      "name": "Halovida",
+      "url": "https://www.amazon.com/stores/halovida/page/03EE23AF-5D93-4041-8187-097ED350676F",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -26582,6 +26606,230 @@
       "id": "141642",
       "name": "Velortor AMZ",
       "url": "https://www.amazon.com/stores/Velortor/page",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141643",
+      "name": "Hugut",
+      "url": "https://www.amazon.com/stores/HUGUT/page/CDC95CBB-EAAB-41B3-A9C0-D5F3D079FAF5",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141646",
+      "name": "SUIGENERLS",
+      "url": "https://www.amazon.com/sp?ie=UTF8&seller=A12H8YA5DVC4FX&asin=B0HMW6LFVX&ref_=dp_merchant_link",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141650",
+      "name": "VFrankness",
+      "url": "https://www.amazon.com/stores/V-Frankness/page/0462C379-3E98-42E7-AA3B-E4591DBF44B6",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141655",
+      "name": "Ballu-DE",
+      "url": "https://www.amazon.de/stores/ballu/page/19348325-61C1-4851-B4F9-934EDEEDD32E",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141657",
+      "name": "THAIGEE",
+      "url": "https://www.amazon.com/stores/page/C7D65C3F-6973-41C9-B4BE-1F9F61AC7808?ingress=2&lp_context_asin=B0H3NH9KPD&visitId=8f64c9c0-6baf-456c-80b9-d1d860e461c7&store_ref=bl_ast_dp_brandlogo_sto&ref_=ast_bln",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141661",
+      "name": "YMX BOXING_US",
+      "url": "https://www.amazon.com/stores/buildsyourskillsandfun/page/A3D1F7F5-5CDD-49DF-8F36-9A7832E29613",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141662",
+      "name": "YMX BOXING_CA",
+      "url": "https://www.amazon.ca/s?srs=37217606011&rh=p_89%3AYMX%2BBOXING",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141663",
+      "name": "YMX BOXING_UK",
+      "url": "https://www.amazon.co.uk/stores/YMXBOXING/page/C1CE172B-2947-4C32-89D2-CD00974502B3",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141664",
+      "name": "YMX BOXING_DE",
+      "url": "https://www.amazon.de/stores/YMXBOXINGBOXENSPORT/page/A9FEF14A-7E5F-4E60-9DF4-77868DC985BB",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141675",
+      "name": "AMZ-UK-Yeeammk",
+      "url": "https://www.amazon.co.uk/stores/Yeeammk/page/19F66086-CB23-47E9-9FBF-BA91F1CA9077",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141678",
+      "name": "Ballu-UK",
+      "url": "https://www.amazon.co.uk/stores/ballu/page/4B176284-94E3-476D-ADD6-D5344D4DF9B1",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141679",
+      "name": "Ballu-FR",
+      "url": "https://www.amazon.fr/stores/ballu/page/C55F2DFB-323F-427D-8FF4-712976C7E01A",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141680",
+      "name": "Ballu-CA",
+      "url": "https://www.amazon.ca/stores/ballu/page/3FA0C27D-B72B-490B-8EB4-0EE85BADADA0",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141682",
+      "name": "DremGara US",
+      "url": "https://www.amazon.com/stores/DremGara/page",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141683",
+      "name": "DremGara CA",
+      "url": "https://www.amazon.ca/stores/DremGa/page",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141693",
+      "name": "DERDUFT",
+      "url": "https://www.amazon.com/stores/DERDUFT/page/5FD607A4-74C2-4824-971E-D1B7F5621366",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141694",
+      "name": "LASENTEUR",
+      "url": "https://www.amazon.com/stores/LASENTEUR/page/378B38D3-7296-4853-A6DD-E296EC0D6F75",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141697",
+      "name": "Skykylin",
+      "url": "https://www.amazon.com/stores/Homepage/page/Skykylin&ref=bl_dp_s_web_0",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141698",
+      "name": "Envyenjoy",
+      "url": "https://www.amazon.com/stores/Homepage/page/Envyenjoy&ref=bl_dp_s_web_0",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141700",
+      "name": "ZMISHIBO",
+      "url": "https://www.amazon.com/stores/ZMISHIBO/page/5BC3D538-980A-46A4-95EC-42428F0A81CB?lp_asin=B0DPHBLS5W&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141702",
+      "name": "JoySpark Toys",
+      "url": "https://www.amazon.com/stores/JoySparkToys/page/",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141703",
+      "name": "Simpleekids",
+      "url": "https://www.amazon.com/stores/Simpleekids/page/A218DC65-020B-4339-8F86-CC3B567F93BD?lp_asin=B0B6J51R5X&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141712",
+      "name": "Uheco",
+      "url": "https://www.amazon.com/stores/Uheco/page/01EF2367-C9E4-492B-BB2E-B26E35861410",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141714",
+      "name": "MOLOSLEEVE",
+      "url": "https://www.amazon.com/stores/MOLOSLEEVE/page/50027C0D-0CE3-42F7-9267-39B8C3F3A36A",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141715",
+      "name": "G-Promise",
+      "url": "https://www.amazon.com/stores/G-Promise/page/97DAB1CC-C590-4731-B94A-F2D3A8C85D2F",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141720",
+      "name": "CARENICE",
+      "url": "https://www.amazon.com/stores/CARENICE/page/71299554-39B9-4144-923A-AF3BCB29B10D",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141725",
+      "name": "Southhelp",
+      "url": "https://www.amazon.com/stores/SOUTHHELP/page/8E2BCFBA-A1DD-4B0F-AA16-B30594A491A5",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141726",
+      "name": "GROWNSY Direct",
+      "url": "https://www.amazon.com/stores/GROWNSY/page/7A947F79-0AD8-4391-8FB5-99734DAC4973",
       "category": "",
       "commission_rate": "",
       "product_count": 0
