@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "timestamp": "2026-12-25T06:32:32.108Z",
+  "timestamp": "2026-12-25T13:02:32.262Z",
   "brands": [
     {
       "id": "amazon.com:aa_ROMM4h2yTsJFuzIU",
@@ -477,7 +477,7 @@
       "name": "HTVRONT [amazon.com]",
       "url": "https://www.amazon.com/stores/page/CB71353F-2052-4250-B0C0-E563BDA60E17",
       "avgCommission": 0.4,
-      "activeProductCount": 3536,
+      "activeProductCount": 3539,
       "biography": "We love. We create. And we share. Inspired by the passion of many innovative craft enthusiasts, we’re committed to providing multiple DIY choice to make crafting easier than ever\n\n“Accessible, durable and affordable.” Have our productions recognized by most customers, we feel empowered and responsible for better product experience.\n\nJoin HTVRONT and wow for your creativity.",
       "brandOwnerName": "Dema store",
       "marketplace": "amazon.com"
@@ -1006,8 +1006,8 @@
       "id": "amazon.com:aa_joPyfL6gQZzYHgCI",
       "name": "Bitvae [amazon.com]",
       "url": "https://www.amazon.com/stores/page/7DACD2E7-5862-415C-BA13-05F7FF0493A2",
-      "avgCommission": 19.8,
-      "activeProductCount": 15,
+      "avgCommission": 14,
+      "activeProductCount": 25,
       "biography": "",
       "brandOwnerName": "Lei 111",
       "marketplace": "amazon.com"
@@ -1266,7 +1266,7 @@
       "id": "amazon.com:aa_BIaJDUhiJ5xDnwRK",
       "name": "Antarctic Star [amazon.com]",
       "url": "",
-      "avgCommission": 5.9,
+      "avgCommission": 5.8,
       "activeProductCount": 1125,
       "biography": "Antarctic Star, established in 2018, specializes in wine coolers, refrigerators, freezers, ice makers, and more. \"Antarctic\" represents coldness, while \"star\" symbolizes becoming a shining star in the freezer and wine cabinet categories. Dedicated to preserving freshness, it illuminates people's desire and sense of happiness through deliciousness.",
       "brandOwnerName": "Rowan Electric Appliance LLC",
@@ -3103,6 +3103,16 @@
       "marketplace": "amazon.com"
     },
     {
+      "id": "amazon.com:aa_y8FnZAz0ICh2Ql5F",
+      "name": "SiroSage [amazon.com]",
+      "url": "https://www.amazon.com/stores/page/E009AE55-35B4-4E37-89F8-9ED7A73FA731",
+      "avgCommission": 11.5,
+      "activeProductCount": 4,
+      "biography": "",
+      "brandOwnerName": "KangYiYuan",
+      "marketplace": "amazon.com"
+    },
+    {
       "id": "amazon.com:aa_e3npSuMOw0cI1oPx",
       "name": "XAROO [amazon.com]",
       "url": "https://www.amazon.com/stores/page/BFDC30CF-6C66-44A0-A3C5-C98E354725FA",
@@ -3213,6 +3223,16 @@
       "marketplace": "amazon.com"
     },
     {
+      "id": "amazon.com:aa_yFuiZAz0ICh2Ql5F",
+      "name": "ETIKEZ [amazon.com]",
+      "url": "https://www.amazon.com/stores/page/59A88926-19A9-4E80-ABE3-03F676992070",
+      "avgCommission": 12.3,
+      "activeProductCount": 64,
+      "biography": "",
+      "brandOwnerName": "YF Exchange Co.",
+      "marketplace": "amazon.com"
+    },
+    {
       "id": "amazon.com:aa_GxAJL2OujxvheoyA",
       "name": "GYS [amazon.com]",
       "url": "https://www.amazon.com/stores/page/95BB274A-2557-452C-8DA8-2AFF64377113",
@@ -3320,16 +3340,6 @@
       "activeProductCount": 53,
       "biography": "Oreeth Laser Hair Removal",
       "brandOwnerName": "Fenvor",
-      "marketplace": "amazon.com"
-    },
-    {
-      "id": "amazon.com:aa_yFuiZAz0ICh2Ql5F",
-      "name": "ETIKEZ [amazon.com]",
-      "url": "https://www.amazon.com/stores/page/59A88926-19A9-4E80-ABE3-03F676992070",
-      "avgCommission": 12.3,
-      "activeProductCount": 64,
-      "biography": "",
-      "brandOwnerName": "YF Exchange Co.",
       "marketplace": "amazon.com"
     },
     {
@@ -3780,6 +3790,16 @@
       "activeProductCount": 23,
       "biography": "",
       "brandOwnerName": "Beyyon",
+      "marketplace": "amazon.com"
+    },
+    {
+      "id": "amazon.com:aa_UnTacGyOZbqXCZfA",
+      "name": "LEVEL8 [amazon.com]",
+      "url": "https://www.amazon.com/stores/page/E9E7753E-5CB1-4B3A-9869-F982C9EEDC1C",
+      "avgCommission": 10,
+      "activeProductCount": 290,
+      "biography": "",
+      "brandOwnerName": "Level 8 Group (US)",
       "marketplace": "amazon.com"
     },
     {
@@ -4943,16 +4963,6 @@
       "marketplace": "amazon.com"
     },
     {
-      "id": "amazon.com:aa_y8FnZAz0ICh2Ql5F",
-      "name": "SiroSage [amazon.com]",
-      "url": "https://www.amazon.com/stores/page/E009AE55-35B4-4E37-89F8-9ED7A73FA731",
-      "avgCommission": 11.5,
-      "activeProductCount": 4,
-      "biography": "",
-      "brandOwnerName": "KangYiYuan",
-      "marketplace": "amazon.com"
-    },
-    {
       "id": "amazon.com:aa_KEsJ3tJwa4xVtejy",
       "name": "Liteland [amazon.com]",
       "url": "https://www.amazon.com/stores/page/E2432AFA-8A65-45F3-BFEC-6B3D1A65BEA0",
@@ -5370,6 +5380,16 @@
       "activeProductCount": 11,
       "biography": "",
       "brandOwnerName": "CatLink USA",
+      "marketplace": "amazon.com"
+    },
+    {
+      "id": "amazon.com:aa_o2Id95SCBij3saph",
+      "name": "Chroma Link [amazon.com]",
+      "url": "",
+      "avgCommission": 18.2,
+      "activeProductCount": 28,
+      "biography": "",
+      "brandOwnerName": "",
       "marketplace": "amazon.com"
     },
     {
@@ -6116,7 +6136,7 @@
       "id": "amazon.com:aa_BI58DUhiJ5xDnwRK",
       "name": "R.W.FLAME [amazon.com]",
       "url": "https://www.amazon.com/stores/page/24CC8136-BF94-4D78-9FEF-14009E0B405A",
-      "avgCommission": 10.8,
+      "avgCommission": 10.6,
       "activeProductCount": 48,
       "biography": "",
       "brandOwnerName": "RWEA",
@@ -6553,16 +6573,6 @@
       "marketplace": "amazon.com"
     },
     {
-      "id": "amazon.com:aa_o2Id95SCBij3saph",
-      "name": "Chroma Link [amazon.com]",
-      "url": "",
-      "avgCommission": 18.2,
-      "activeProductCount": 28,
-      "biography": "",
-      "brandOwnerName": "",
-      "marketplace": "amazon.com"
-    },
-    {
       "id": "amazon.com:aa_bTQyUnbC9BPBIgfA",
       "name": "Ms Chenxiaoying [amazon.com]",
       "url": "",
@@ -6990,6 +7000,16 @@
       "activeProductCount": 115,
       "biography": "",
       "brandOwnerName": "Overallfit",
+      "marketplace": "amazon.com"
+    },
+    {
+      "id": "amazon.com:aa_CsGeHH41LFuS5TUD",
+      "name": "LEENEXUS [amazon.com]",
+      "url": "https://www.amazon.com/stores/page/A46E1BA8-20CD-4532-A08B-606287F604E2",
+      "avgCommission": 15,
+      "activeProductCount": 6,
+      "biography": "LEENEXUS specializes in high-strength, transparent, waterproof adhesives for shoes, jewelry, ceramics, and nail art. Our formulas are fast-curing, odorless, and safe for daily use, helping creators and households fix and craft with confidence.",
+      "brandOwnerName": "Lilinktech",
       "marketplace": "amazon.com"
     },
     {
@@ -14173,16 +14193,6 @@
       "marketplace": "amazon.co.uk"
     },
     {
-      "id": "amazon.co.uk:aa_ROgg4h2yTsJFuzIU",
-      "name": "TYPONOS [amazon.co.uk]",
-      "url": "",
-      "avgCommission": 11.5,
-      "activeProductCount": 3,
-      "biography": "",
-      "brandOwnerName": "junwenlaowu",
-      "marketplace": "amazon.co.uk"
-    },
-    {
       "id": "amazon.co.uk:aa_Xe7wq4APh5c0y84A",
       "name": "Xgody [amazon.co.uk]",
       "url": "https://www.amazon.co.uk/stores/page/6523480C-E044-4802-A4AF-716F98FAE5DC",
@@ -14283,6 +14293,16 @@
       "marketplace": "amazon.co.uk"
     },
     {
+      "id": "amazon.co.uk:aa_ROgg4h2yTsJFuzIU",
+      "name": "TYPONOS [amazon.co.uk]",
+      "url": "",
+      "avgCommission": 11.5,
+      "activeProductCount": 3,
+      "biography": "",
+      "brandOwnerName": "junwenlaowu",
+      "marketplace": "amazon.co.uk"
+    },
+    {
       "id": "amazon.co.uk:aa_KuaE3tJwa4xVtejy",
       "name": "Lecomely [amazon.co.uk]",
       "url": "https://www.amazon.co.uk/stores/page/709C6841-FB65-48BC-9E1B-6130131223B1",
@@ -14350,16 +14370,6 @@
       "activeProductCount": 5,
       "biography": "",
       "brandOwnerName": "Funny fly EUR",
-      "marketplace": "amazon.co.uk"
-    },
-    {
-      "id": "amazon.co.uk:aa_gAtEj9Kco6KtlNFE",
-      "name": "FLEXYVA [amazon.co.uk]",
-      "url": "",
-      "avgCommission": 15.8,
-      "activeProductCount": 4,
-      "biography": "",
-      "brandOwnerName": "YangGuiLanDa",
       "marketplace": "amazon.co.uk"
     },
     {
@@ -14450,6 +14460,16 @@
       "activeProductCount": 2,
       "biography": "",
       "brandOwnerName": "",
+      "marketplace": "amazon.co.uk"
+    },
+    {
+      "id": "amazon.co.uk:aa_gAtEj9Kco6KtlNFE",
+      "name": "FLEXYVA [amazon.co.uk]",
+      "url": "",
+      "avgCommission": 20,
+      "activeProductCount": 4,
+      "biography": "",
+      "brandOwnerName": "YangGuiLanDa",
       "marketplace": "amazon.co.uk"
     },
     {
@@ -15833,6 +15853,16 @@
       "marketplace": "amazon.ca"
     },
     {
+      "id": "amazon.ca:aa_2NWyRFkEbRvJ3VRq",
+      "name": "MORENTO [amazon.ca]",
+      "url": "https://www.amazon.ca/stores/page/D1575BF3-205D-4551-B8FC-C82DE91EF7D6",
+      "avgCommission": 10.8,
+      "activeProductCount": 36,
+      "biography": "Join the MORENTO Affiliate Program and Promote Cleaner, Healthier Air! At MORENTO, we’re committed to enhancing lives by providing premium air purifiers and humidifiers designed to create healthier, more comfortable living spaces. Our innovative products help you and your loved ones enjoy cleaner air for better living. We’re excited to introduce our Affiliate Program, offering a 10% commission on every sale from your site. Share products that contribute to a healthier lifestyle and earn rewards along the way! Why Partner with MORENTO? Premium air purifiers and humidifiers. Attractive 10% commission on sales. Easy-to-use affiliate platform. Coming Soon: Our new space heaters! Be among the first to promote these exciting additions as we expand our product line. Don’t wait—join the MORENTO family today and help others breathe easier while earning great commissions! Learn more: www.morentolife.com",
+      "brandOwnerName": "Chromalinksol.INC",
+      "marketplace": "amazon.ca"
+    },
+    {
       "id": "amazon.ca:aa_oR2R95SCBij3saph",
       "name": "Aecooly [amazon.ca]",
       "url": "https://www.amazon.ca/stores/page/C570697C-243E-4CFB-90E0-6A7CE112BFC1",
@@ -15903,6 +15933,16 @@
       "marketplace": "amazon.ca"
     },
     {
+      "id": "amazon.ca:aa_qw3W0aTkdvCeUDdc",
+      "name": "FLEXYVA [amazon.ca]",
+      "url": "https://www.amazon.ca/stores/page/2D84D27D-0F90-4029-B5F3-D85F009DFF4D",
+      "avgCommission": 9.8,
+      "activeProductCount": 7,
+      "biography": "",
+      "brandOwnerName": "YF Exchange Co.",
+      "marketplace": "amazon.ca"
+    },
+    {
       "id": "amazon.ca:aa_hjTmvD9L1zR8KalJ",
       "name": "FLEXYVA [amazon.ca]",
       "url": "https://www.amazon.ca/stores/page/2D84D27D-0F90-4029-B5F3-D85F009DFF4D",
@@ -15920,16 +15960,6 @@
       "activeProductCount": 10,
       "biography": "",
       "brandOwnerName": "YEEYIN Meirong Official Store",
-      "marketplace": "amazon.ca"
-    },
-    {
-      "id": "amazon.ca:aa_qw3W0aTkdvCeUDdc",
-      "name": "FLEXYVA [amazon.ca]",
-      "url": "https://www.amazon.ca/stores/page/2D84D27D-0F90-4029-B5F3-D85F009DFF4D",
-      "avgCommission": 9.8,
-      "activeProductCount": 7,
-      "biography": "",
-      "brandOwnerName": "YF Exchange Co.",
       "marketplace": "amazon.ca"
     },
     {
@@ -15973,16 +16003,6 @@
       "marketplace": "amazon.ca"
     },
     {
-      "id": "amazon.ca:aa_cgZTBj4TfOUW3PZC",
-      "name": "TYPONOS [amazon.ca]",
-      "url": "https://www.amazon.ca/stores/page/76D8D05C-4698-4A22-8664-D63683A6F98F",
-      "avgCommission": 12.5,
-      "activeProductCount": 22,
-      "biography": "",
-      "brandOwnerName": "PARKEE_Stationery",
-      "marketplace": "amazon.ca"
-    },
-    {
       "id": "amazon.ca:aa_4BgeNiQ63ly2xGAZ",
       "name": "FLEXISPOT [amazon.ca]",
       "url": "https://www.amazon.ca/stores/page/70F8FEE3-9B51-46F3-A12B-F62198A0E7C0",
@@ -15990,6 +16010,16 @@
       "activeProductCount": 405,
       "biography": "",
       "brandOwnerName": "FLEXIMOUNTS",
+      "marketplace": "amazon.ca"
+    },
+    {
+      "id": "amazon.ca:aa_cgZTBj4TfOUW3PZC",
+      "name": "TYPONOS [amazon.ca]",
+      "url": "https://www.amazon.ca/stores/page/76D8D05C-4698-4A22-8664-D63683A6F98F",
+      "avgCommission": 12.5,
+      "activeProductCount": 22,
+      "biography": "",
+      "brandOwnerName": "PARKEE_Stationery",
       "marketplace": "amazon.ca"
     },
     {
@@ -16083,13 +16113,13 @@
       "marketplace": "amazon.ca"
     },
     {
-      "id": "amazon.ca:aa_2NWyRFkEbRvJ3VRq",
-      "name": "MORENTO [amazon.ca]",
-      "url": "https://www.amazon.ca/stores/page/D1575BF3-205D-4551-B8FC-C82DE91EF7D6",
-      "avgCommission": 10.8,
-      "activeProductCount": 36,
-      "biography": "Join the MORENTO Affiliate Program and Promote Cleaner, Healthier Air! At MORENTO, we’re committed to enhancing lives by providing premium air purifiers and humidifiers designed to create healthier, more comfortable living spaces. Our innovative products help you and your loved ones enjoy cleaner air for better living. We’re excited to introduce our Affiliate Program, offering a 10% commission on every sale from your site. Share products that contribute to a healthier lifestyle and earn rewards along the way! Why Partner with MORENTO? Premium air purifiers and humidifiers. Attractive 10% commission on sales. Easy-to-use affiliate platform. Coming Soon: Our new space heaters! Be among the first to promote these exciting additions as we expand our product line. Don’t wait—join the MORENTO family today and help others breathe easier while earning great commissions! Learn more: www.morentolife.com",
-      "brandOwnerName": "Chromalinksol.INC",
+      "id": "amazon.ca:aa_z15yvg7aQREXsQLb",
+      "name": "PERECT [amazon.ca]",
+      "url": "",
+      "avgCommission": 10.4,
+      "activeProductCount": 15,
+      "biography": "",
+      "brandOwnerName": "PERECT-CA",
       "marketplace": "amazon.ca"
     },
     {
@@ -16160,16 +16190,6 @@
       "activeProductCount": 8,
       "biography": "",
       "brandOwnerName": "ChefRobot",
-      "marketplace": "amazon.ca"
-    },
-    {
-      "id": "amazon.ca:aa_z15yvg7aQREXsQLb",
-      "name": "PERECT [amazon.ca]",
-      "url": "",
-      "avgCommission": 10.8,
-      "activeProductCount": 15,
-      "biography": "",
-      "brandOwnerName": "PERECT-CA",
       "marketplace": "amazon.ca"
     },
     {
@@ -16490,6 +16510,16 @@
       "activeProductCount": 5,
       "biography": "",
       "brandOwnerName": "LaserPecker",
+      "marketplace": "amazon.ca"
+    },
+    {
+      "id": "amazon.ca:aa_hfnPvD9L1zR8KalJ",
+      "name": "Aulumu [amazon.ca]",
+      "url": "https://www.amazon.ca/stores/page/7B406117-9E8B-4BDD-B686-AF0F3CCDCE4D",
+      "avgCommission": 5,
+      "activeProductCount": 295,
+      "biography": "",
+      "brandOwnerName": "maigu",
       "marketplace": "amazon.ca"
     },
     {
@@ -17163,6 +17193,16 @@
       "marketplace": "amazon.de"
     },
     {
+      "id": "amazon.de:aa_VHZjtrAa2ThKAVk9",
+      "name": "zhu hai shi xi bo shi ke ji you xian gong si [amazon.de]",
+      "url": "",
+      "avgCommission": 8,
+      "activeProductCount": 2,
+      "biography": "",
+      "brandOwnerName": "",
+      "marketplace": "amazon.de"
+    },
+    {
       "id": "amazon.de:aa_vfglnAYskNtsfiMN",
       "name": "JSAUX [amazon.de]",
       "url": "https://www.amazon.de/stores/page/E44755C2-63EB-4B66-9638-585E1EA995C3",
@@ -17263,13 +17303,13 @@
       "marketplace": "amazon.de"
     },
     {
-      "id": "amazon.de:aa_VHZjtrAa2ThKAVk9",
-      "name": "zhu hai shi xi bo shi ke ji you xian gong si [amazon.de]",
+      "id": "amazon.de:aa_UhSTcGyOZbqXCZfA",
+      "name": "ETIKEZ [amazon.de]",
       "url": "",
-      "avgCommission": 8,
-      "activeProductCount": 2,
+      "avgCommission": 15.6,
+      "activeProductCount": 29,
       "biography": "",
-      "brandOwnerName": "",
+      "brandOwnerName": "junwenlaowu",
       "marketplace": "amazon.de"
     },
     {
@@ -17310,16 +17350,6 @@
       "activeProductCount": 27,
       "biography": "",
       "brandOwnerName": "TOPK UK",
-      "marketplace": "amazon.de"
-    },
-    {
-      "id": "amazon.de:aa_UhSTcGyOZbqXCZfA",
-      "name": "ETIKEZ [amazon.de]",
-      "url": "",
-      "avgCommission": 14.9,
-      "activeProductCount": 29,
-      "biography": "",
-      "brandOwnerName": "junwenlaowu",
       "marketplace": "amazon.de"
     },
     {

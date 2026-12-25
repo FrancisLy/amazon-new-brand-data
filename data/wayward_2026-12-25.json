@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "timestamp": "2026-12-25T06:32:32.098Z",
+  "timestamp": "2026-12-25T13:02:32.256Z",
   "brands": [
     {
       "id": "9989",
@@ -351,7 +351,7 @@
       "name": "AGVEE",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 1047,
+      "active_products_count": 1046,
       "description": ""
     },
     {
@@ -878,8 +878,8 @@
       "id": "13400",
       "name": "Antarctic Star",
       "url": "",
-      "avg_commission": 10.23,
-      "active_products_count": 610,
+      "avg_commission": 10.24,
+      "active_products_count": 608,
       "description": ""
     },
     {
@@ -1407,7 +1407,7 @@
       "name": "Ausic",
       "url": "",
       "avg_commission": 13.22,
-      "active_products_count": 138,
+      "active_products_count": 139,
       "description": ""
     },
     {
@@ -1959,7 +1959,7 @@
       "name": "Beetles Gel Polish",
       "url": "",
       "avg_commission": 11.07,
-      "active_products_count": 7318,
+      "active_products_count": 7319,
       "description": ""
     },
     {
@@ -2855,7 +2855,7 @@
       "name": "Burloptuous",
       "url": "",
       "avg_commission": 20,
-      "active_products_count": 5,
+      "active_products_count": 6,
       "description": ""
     },
     {
@@ -5334,8 +5334,8 @@
       "id": "13542",
       "name": "Electactic",
       "url": "",
-      "avg_commission": 10.12,
-      "active_products_count": 373,
+      "avg_commission": 10.14,
+      "active_products_count": 367,
       "description": ""
     },
     {
@@ -6735,7 +6735,7 @@
       "name": "Garvee",
       "url": "",
       "avg_commission": 13.65,
-      "active_products_count": 9966,
+      "active_products_count": 9965,
       "description": ""
     },
     {
@@ -6743,7 +6743,7 @@
       "name": "Garveehome",
       "url": "",
       "avg_commission": 13.64,
-      "active_products_count": 12630,
+      "active_products_count": 12626,
       "description": ""
     },
     {
@@ -6759,7 +6759,7 @@
       "name": "GarveeTech",
       "url": "",
       "avg_commission": 13.59,
-      "active_products_count": 7739,
+      "active_products_count": 7738,
       "description": ""
     },
     {
@@ -8487,7 +8487,7 @@
       "name": "IDEALHOUSE",
       "url": "",
       "avg_commission": 13.08,
-      "active_products_count": 25,
+      "active_products_count": 24,
       "description": ""
     },
     {
@@ -9151,7 +9151,7 @@
       "name": "Jinx",
       "url": "",
       "avg_commission": 20,
-      "active_products_count": 58,
+      "active_products_count": 57,
       "description": ""
     },
     {
@@ -9255,7 +9255,7 @@
       "name": "John Friend Publishing",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 61,
+      "active_products_count": 58,
       "description": ""
     },
     {
@@ -9462,8 +9462,8 @@
       "id": "19661",
       "name": "JustFoodForDogs",
       "url": "",
-      "avg_commission": 21.47,
-      "active_products_count": 85,
+      "avg_commission": 21.43,
+      "active_products_count": 84,
       "description": ""
     },
     {
@@ -10263,7 +10263,7 @@
       "name": "LAUNCH",
       "url": "",
       "avg_commission": 10.16,
-      "active_products_count": 62,
+      "active_products_count": 63,
       "description": ""
     },
     {
@@ -10487,7 +10487,7 @@
       "name": "LEVOIT",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 19,
+      "active_products_count": 18,
       "description": ""
     },
     {
@@ -13831,7 +13831,7 @@
       "name": "Panther Vision",
       "url": "",
       "avg_commission": 20,
-      "active_products_count": 108,
+      "active_products_count": 109,
       "description": ""
     },
     {
@@ -16271,7 +16271,7 @@
       "name": "SEALIGHT",
       "url": "",
       "avg_commission": 12.01,
-      "active_products_count": 324,
+      "active_products_count": 323,
       "description": ""
     },
     {
@@ -19807,7 +19807,7 @@
       "name": "VISOONE",
       "url": "",
       "avg_commission": 15,
-      "active_products_count": 128,
+      "active_products_count": 129,
       "description": ""
     },
     {
@@ -20287,7 +20287,7 @@
       "name": "Wemore",
       "url": "",
       "avg_commission": 10,
-      "active_products_count": 315,
+      "active_products_count": 316,
       "description": ""
     },
     {

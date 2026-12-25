@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "timestamp": "2026-12-25T06:32:32.088Z",
+  "timestamp": "2026-12-25T13:02:32.248Z",
   "brands": [
     {
       "id": "88868",
@@ -8019,6 +8019,14 @@
       "product_count": 0
     },
     {
+      "id": "136729",
+      "name": "RayNeo official",
+      "url": "https://www.amazon.com/stores/page/25FC450F-CA3C-4DBD-BAF2-9213F2B771F6",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
       "id": "136747",
       "name": "Mistriddle",
       "url": "https://www.amazon.com/stores/Mistriddle/page/E0D16BBB-FAC2-4756-9A50-FEB5BFAED97C",
@@ -14867,6 +14875,14 @@
       "product_count": 0
     },
     {
+      "id": "138641",
+      "name": "waterfly UK",
+      "url": "https://www.amazon.co.uk/stores/Waterfly/page/DF083044-8AF0-4C75-96E2-3A680233E82F",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
       "id": "138643",
       "name": "DUPASU",
       "url": "https://www.amazon.com/stores/DUPASU/page/5C382C97-A4A0-471A-8CD7-B5AA7D52CC8F?ingress=3",
@@ -18947,6 +18963,14 @@
       "product_count": 0
     },
     {
+      "id": "139771",
+      "name": "Magnifique  AMZ/US",
+      "url": "https://www.amazon.com/stores/Magnifique/page/6B256E0E-EC90-4F8D-81F6-966DACC1D830?lp_asin=B0GHWVBPLY&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
       "id": "139772",
       "name": "VOOBANG",
       "url": "https://www.amazon.com/stores/VooBang/page/CF98E67F-48A6-4072-A63C-E49F11EDC278",
@@ -22750,14 +22774,6 @@
       "id": "140673",
       "name": "KNKA-US",
       "url": "https://www.amazon.com/stores/KNKA/page/DEEAB5A1-717E-4E77-97B4-3E9A172080A4",
-      "category": "",
-      "commission_rate": "",
-      "product_count": 0
-    },
-    {
-      "id": "140674",
-      "name": "ANTHBOT US",
-      "url": "https://www.amazon.com/stores/ANTHBOT/page/472E5ED3-681E-4AAB-94D3-CF66969EEFE5",
       "category": "",
       "commission_rate": "",
       "product_count": 0
@@ -26667,9 +26683,25 @@
       "product_count": 0
     },
     {
+      "id": "141782",
+      "name": "Flysounds",
+      "url": "https://www.amazon.com/stores/FLYSOUND/page/F39C2F12-EED8-40FC-A797-BD3ADB7C419B",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
       "id": "141783",
       "name": "SeyQmou",
       "url": "https://www.amazon.com/stores/SeyQmou/page/",
+      "category": "",
+      "commission_rate": "",
+      "product_count": 0
+    },
+    {
+      "id": "141800",
+      "name": "WATERFLY DE",
+      "url": "https://www.amazon.de/stores/WATERFLY/page/FD69D837-6AA8-4D86-A6D6-16013A14D62F",
       "category": "",
       "commission_rate": "",
       "product_count": 0
