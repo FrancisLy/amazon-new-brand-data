@@ -52,6 +52,12 @@ function buildPlatformLines(platformName, result) {
       else if (b.avg_commission > 0) line += ` | 佣金${b.avg_commission}%`;
       if (b.activeProductCount > 0) line += ` | 产品${b.activeProductCount}`;
       else if (b.active_products_count > 0) line += ` | 产品${b.active_products_count}`;
+      // 品牌词搜索量/CPC（Google Ads Keyword Planner 数据，配置凭据后才有）
+      const km = b.keywordMetrics;
+      if (km) {
+        line += km.searches > 0 ? ` | 搜索量${km.searches.toLocaleString('en-US')}` : ' | 搜索量–';
+        line += (km.lowBid > 0 || km.highBid > 0) ? ` | CPC$${km.lowBid.toFixed(2)}~${km.highBid.toFixed(2)}` : ' | CPC–';
+      }
       lines.push(line);
     }
   }

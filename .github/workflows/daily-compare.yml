@@ -4,10 +4,10 @@ on:
   schedule:
     # 主任务：00:23 UTC = 北京 08:23。刻意避开整点（尤其 UTC 午夜）——GitHub Actions 高峰时段会延迟甚至跳过定时任务
     - cron: '23 0 * * *'
-    # 备用：02:23 UTC = 北京 10:23。若主任务被 GitHub 跳过/延迟，兑底触发
+    # 备用：02:23 UTC = 北京 10:23。若主任务被 GitHub 跳过/延迟，兜底触发
     # （代码里有防重复推送：当日已成功推送过会自动跳过，不会重复发消息）
     - cron: '23 2 * * *'
-  # 代码变更时自动跑一次（作为定时任务的验证/兑底）；排除 data/ 避免数据提交触发循环
+  # 代码变更时自动跑一次（作为定时任务的验证/兜底）；排除 data/ 避免数据提交触发循环
   push:
     branches: [main]
     paths:
@@ -15,7 +15,7 @@ on:
       - 'fetchers/**'
       - 'utils/**'
       - '.github/workflows/**'
-  # 支持手动触发（当前 GitHub UI 未渲染按钮，保留声明以便未来可用）
+  # 支持手动触发
   workflow_dispatch:
 
 permissions:
@@ -47,6 +47,13 @@ jobs:
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_CHAT_ID: ${{ secrets.FEISHU_CHAT_ID }}
+          # Google Ads API（品牌词搜索量/CPC，未配置时任务自动跳过该功能）
+          GOOGLE_ADS_DEVELOPER_TOKEN: ${{ secrets.GOOGLE_ADS_DEVELOPER_TOKEN }}
+          GOOGLE_ADS_CUSTOMER_ID: ${{ secrets.GOOGLE_ADS_CUSTOMER_ID }}
+          GOOGLE_ADS_LOGIN_CUSTOMER_ID: ${{ secrets.GOOGLE_ADS_LOGIN_CUSTOMER_ID }}
+          GOOGLE_ADS_CLIENT_ID: ${{ secrets.GOOGLE_ADS_CLIENT_ID }}
+          GOOGLE_ADS_CLIENT_SECRET: ${{ secrets.GOOGLE_ADS_CLIENT_SECRET }}
+          GOOGLE_ADS_REFRESH_TOKEN: ${{ secrets.GOOGLE_ADS_REFRESH_TOKEN }}
         run: node -e "require('./index.js').runDailyTask().catch(e=>{console.error(e);process.exit(1);})"
 
       - name: 提交并推送最新历史数据

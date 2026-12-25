@@ -9,6 +9,7 @@ const { fetchWaywardBrands } = require('./fetchers/wayward');
 const { fetchArtemisAdsBrands } = require('./fetchers/artemisads');
 const { saveBrands, loadBrands, getYesterdayDate, getDateString, compareBrands, cleanupOldHistory } = require('./utils/storage');
 const { sendFeishuNotification } = require('./utils/feishu');
+const { fetchKeywordMetrics } = require('./utils/keywordVolume');
 
 const LEVANTA_API_KEY = process.env.LEVANTA_API_KEY;
 const PARTNERBOOST_API_KEY = process.env.PARTNERBOOST_API_KEY;
@@ -19,9 +20,14 @@ const FEISHU_APP_ID = process.env.FEISHU_APP_ID;
 const FEISHU_APP_SECRET = process.env.FEISHU_APP_SECRET;
 const FEISHU_CHAT_ID = process.env.FEISHU_CHAT_ID;
 
+// 清理品牌名：去掉 ArtemisAds 名称里的 [amazon.com] 等 marketplace 后缀
+function cleanBrandName(name) {
+  return (name || '').replace(/\s*\[amazon\.[a-z.]+\]\s*$/i, '').trim();
+}
+
 async function runDailyTask() {
   // 防重复推送：只有当日成功推送过（成功标记存在）才跳过
-  // 用途：主备双 cron 兜底场景下避免同一天重复推送；发送失败不写标记，备任务仍会重试
+  // 用途：主备双 cron 兑底场景下避免同一天重复推送；发送失败不写标记，备任务仍会重试
   const todayStr = getDateString();
   const successMarker = path.join(__dirname, 'data', `.success_${todayStr}.json`);
   if (fs.existsSync(successMarker)) {
@@ -76,6 +82,46 @@ async function runDailyTask() {
           error: result.reason && result.reason.message || String(result.reason)
         };
       }
+    }
+
+    // === 品牌词搜索量/CPC（Google Ads API，即 Keyword Planner 数据源） ===
+    // 凭据未配置时自动跳过，不影响主流程
+    const googleAdsCfg = {
+      developerToken: process.env.GOOGLE_ADS_DEVELOPER_TOKEN,
+      customerId: process.env.GOOGLE_ADS_CUSTOMER_ID,
+      loginCustomerId: process.env.GOOGLE_ADS_LOGIN_CUSTOMER_ID,
+      clientId: process.env.GOOGLE_ADS_CLIENT_ID,
+      clientSecret: process.env.GOOGLE_ADS_CLIENT_SECRET,
+      refreshToken: process.env.GOOGLE_ADS_REFRESH_TOKEN
+    };
+    if (googleAdsCfg.developerToken && googleAdsCfg.customerId && googleAdsCfg.clientId && googleAdsCfg.clientSecret && googleAdsCfg.refreshToken) {
+      // 收集所有平台新增品牌的品牌词（去掉 ArtemisAds 的 [amazon.com] 后缀），去重
+      const brandNames = new Set();
+      for (const key of Object.keys(comparisonResults)) {
+        for (const b of comparisonResults[key].new || []) {
+          const name = cleanBrandName(b.name);
+          if (name) brandNames.add(name);
+        }
+      }
+      if (brandNames.size > 0) {
+        console.log(`\n查询 ${brandNames.size} 个品牌词的搜索量/CPC...`);
+        try {
+          const metrics = await fetchKeywordMetrics([...brandNames], googleAdsCfg);
+          console.log(`关键词数据获取完成：${Object.keys(metrics).length} 个有数据`);
+          // 把数据挂到对应品牌对象上（此时数据文件已保存，不会写入快照）
+          for (const key of Object.keys(comparisonResults)) {
+            for (const b of comparisonResults[key].new || []) {
+              const name = cleanBrandName(b.name);
+              const m = name && metrics[name.toLowerCase()];
+              if (m) b.keywordMetrics = m;
+            }
+          }
+        } catch (e) {
+          console.error(`品牌词查询失败（不影响主流程）: ${e.message}`);
+        }
+      }
+    } else {
+      console.log('\nGOOGLE_ADS_* 未完整配置，跳过品牌词搜索量查询');
     }
 
     console.log('\n=== 比对结果 ===');
