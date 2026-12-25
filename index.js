@@ -28,9 +28,10 @@ function cleanBrandName(name) {
 async function runDailyTask() {
   // 防重复推送：只有当日成功推送过（成功标记存在）才跳过
   // 用途：主备双 cron 兑底场景下避免同一天重复推送；发送失败不写标记，备任务仍会重试
+  // FORCE_RUN=true（手动触发时勾选 force）可绕过守卫，用于验证
   const todayStr = getDateString();
   const successMarker = path.join(__dirname, 'data', `.success_${todayStr}.json`);
-  if (fs.existsSync(successMarker)) {
+  if (fs.existsSync(successMarker) && process.env.FORCE_RUN !== 'true') {
     console.log(`今日(${todayStr})已成功推送过，跳过本次执行`);
     return;
   }
