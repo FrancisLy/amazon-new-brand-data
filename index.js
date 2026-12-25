@@ -9,7 +9,7 @@ const { fetchWaywardBrands } = require('./fetchers/wayward');
 const { fetchArtemisAdsBrands } = require('./fetchers/artemisads');
 const { saveBrands, loadBrands, getYesterdayDate, getDateString, compareBrands, cleanupOldHistory } = require('./utils/storage');
 const { sendFeishuNotification } = require('./utils/feishu');
-const { fetchKeywordMetrics } = require('./utils/keywordVolume');
+const { fetchKeywordMetrics, listAccessibleCustomers } = require('./utils/keywordVolume');
 
 const LEVANTA_API_KEY = process.env.LEVANTA_API_KEY;
 const PARTNERBOOST_API_KEY = process.env.PARTNERBOOST_API_KEY;
@@ -86,15 +86,32 @@ async function runDailyTask() {
 
     // === 品牌词搜索量/CPC（Google Ads API，即 Keyword Planner 数据源） ===
     // 凭据未配置时自动跳过，不影响主流程
+    // 支持两种认证：服务账号（GOOGLE_ADS_SERVICE_ACCOUNT_JSON）或 OAuth refresh token
     const googleAdsCfg = {
-      developerToken: process.env.GOOGLE_ADS_DEVELOPER_TOKEN,
+      serviceAccountJson: process.env.GOOGLE_ADS_SERVICE_ACCOUNT_JSON,
       customerId: process.env.GOOGLE_ADS_CUSTOMER_ID,
       loginCustomerId: process.env.GOOGLE_ADS_LOGIN_CUSTOMER_ID,
       clientId: process.env.GOOGLE_ADS_CLIENT_ID,
       clientSecret: process.env.GOOGLE_ADS_CLIENT_SECRET,
       refreshToken: process.env.GOOGLE_ADS_REFRESH_TOKEN
     };
-    if (googleAdsCfg.developerToken && googleAdsCfg.customerId && googleAdsCfg.clientId && googleAdsCfg.clientSecret && googleAdsCfg.refreshToken) {
+    const hasServiceAccount = !!googleAdsCfg.serviceAccountJson;
+    const hasOAuthCreds = !!(googleAdsCfg.clientId && googleAdsCfg.clientSecret && googleAdsCfg.refreshToken);
+
+    if (hasServiceAccount && !googleAdsCfg.customerId) {
+      // 诊断模式：配置了服务账号但没填客户 ID，列出该账号可访问的 Ads 账号，方便补配
+      console.log('\n[Google Ads 诊断] 已配置服务账号，但缺少 GOOGLE_ADS_CUSTOMER_ID，查询可访问账号...');
+      try {
+        const customers = await listAccessibleCustomers(googleAdsCfg);
+        if (customers.length > 0) {
+          console.log(`[Google Ads 诊断] 服务账号可访问的 Ads 客户账号：${customers.join(', ')}。请把对应编号填入 GOOGLE_ADS_CUSTOMER_ID secret`);
+        } else {
+          console.log('[Google Ads 诊断] 服务账号当前无法访问任何 Ads 客户账号（可能需要改用 OAuth 授权或在 Ads 后台关联该服务账号邮箱）');
+        }
+      } catch (e) {
+        console.error(`[Google Ads 诊断] 失败: ${e.message}`);
+      }
+    } else if ((hasServiceAccount || hasOAuthCreds) && googleAdsCfg.customerId) {
       // 收集所有平台新增品牌的品牌词（去掉 ArtemisAds 的 [amazon.com] 后缀），去重
       const brandNames = new Set();
       for (const key of Object.keys(comparisonResults)) {
@@ -121,7 +138,7 @@ async function runDailyTask() {
         }
       }
     } else {
-      console.log('\nGOOGLE_ADS_* 未完整配置，跳过品牌词搜索量查询');
+      console.log('\nGOOGLE_ADS_* 未配置，跳过品牌词搜索量查询');
     }
 
     console.log('\n=== 比对结果 ===');

@@ -1,14 +1,53 @@
 const axios = require('axios');
+const crypto = require('crypto');
 
 // Google Ads API 版本：按优先顺序尝试（旧版本会被官方逐步下线）
-const API_VERSIONS = ['v21', 'v20', 'v19', 'v18'];
+const API_VERSIONS = ['v26', 'v25', 'v24', 'v23', 'v22', 'v21'];
 const CHUNK_SIZE = 20;          // generateKeywordIdeas 的 keywordSeed 关键词上限
 const REQUEST_TIMEOUT = 30000;
 
 /**
- * 用 refresh token 换取 access token（有效期约 1 小时，每次任务跑一次即可）
+ * base64url 编码
  */
-async function getAccessToken(cfg) {
+function b64url(str) {
+  return Buffer.from(str).toString('base64url');
+}
+
+/**
+ * 服务账号 JWT 自签换取 access token（无需 refresh token）
+ */
+async function getTokenFromServiceAccount(sa) {
+  const now = Math.floor(Date.now() / 1000);
+  const header = b64url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+  const claims = b64url(JSON.stringify({
+    iss: sa.client_email,
+    scope: 'https://www.googleapis.com/auth/adwords',
+    aud: sa.token_uri || 'https://oauth2.googleapis.com/token',
+    iat: now,
+    exp: now + 3600
+  }));
+  const input = `${header}.${claims}`;
+  const signature = b64url(crypto.createSign('RSA-SHA256').update(input).sign(sa.private_key));
+  const assertion = `${input}.${signature}`;
+
+  const resp = await axios.post(
+    sa.token_uri || 'https://oauth2.googleapis.com/token',
+    new URLSearchParams({
+      grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+      assertion
+    }).toString(),
+    {
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      timeout: REQUEST_TIMEOUT
+    }
+  );
+  return resp.data.access_token;
+}
+
+/**
+ * OAuth refresh token 换取 access token（备用方式）
+ */
+async function getTokenFromRefreshToken(cfg) {
   const resp = await axios.post('https://oauth2.googleapis.com/token', {
     client_id: cfg.clientId,
     client_secret: cfg.clientSecret,
@@ -19,27 +58,77 @@ async function getAccessToken(cfg) {
 }
 
 /**
+ * 获取 access token：优先服务账号，其次 OAuth refresh token
+ */
+async function getAccessToken(cfg) {
+  if (cfg.serviceAccountJson) {
+    const sa = typeof cfg.serviceAccountJson === 'string'
+      ? JSON.parse(cfg.serviceAccountJson)
+      : cfg.serviceAccountJson;
+    return getTokenFromServiceAccount(sa);
+  }
+  return getTokenFromRefreshToken(cfg);
+}
+
+/**
+ * 构造请求头。注意：2026-09 起 developer token 已废弃（权限绑定 GCP 项目），不再传递
+ */
+function buildHeaders(accessToken, cfg) {
+  const headers = {
+    'Authorization': `Bearer ${accessToken}`,
+    'Content-Type': 'application/json'
+  };
+  // login-customer-id：通过 MCC 经理账号访问子账号时需要；去掉横杠
+  if (cfg.loginCustomerId) {
+    headers['login-customer-id'] = String(cfg.loginCustomerId).replace(/-/g, '');
+  }
+  return headers;
+}
+
+/**
+ * 生成请求 URL 候选：各版本 × 两种路径写法
+ */
+function urlCandidates(cid) {
+  const urls = [];
+  for (const version of API_VERSIONS) {
+    urls.push(`https://googleads.googleapis.com/${version}/customers/${cid}/keywordPlanIdeas:generateKeywordIdeas`);
+    urls.push(`https://googleads.googleapis.com/${version}/customers/${cid}:generateKeywordIdeas`);
+  }
+  return urls;
+}
+
+/**
+ * 列出当前凭据可访问的 Google Ads 客户账号（用于诊断配置）
+ */
+async function listAccessibleCustomers(cfg) {
+  const accessToken = await getAccessToken(cfg);
+  const headers = { 'Authorization': `Bearer ${accessToken}` };
+
+  for (const version of API_VERSIONS) {
+    const url = `https://googleads.googleapis.com/${version}/customers:listAccessibleCustomers`;
+    try {
+      const resp = await axios.get(url, { headers, timeout: REQUEST_TIMEOUT });
+      return (resp.data.resourceNames || []).map(r => r.replace('customers/', ''));
+    } catch (error) {
+      const status = error.response && error.response.status;
+      if (status !== 404 && status !== 400) throw error;
+    }
+  }
+  return [];
+}
+
+/**
  * 批量查询关键词在美国站的月均搜索量 + 首页出价区间（即 Keyword Planner 数据）
  *
  * @param {string[]} keywords 品牌词列表
- * @param {object} cfg Google Ads 凭据 {developerToken, customerId, loginCustomerId, clientId, clientSecret, refreshToken}
+ * @param {object} cfg {serviceAccountJson, customerId, loginCustomerId, clientId, clientSecret, refreshToken}
  * @returns {object} { [小写关键词]: {searches, lowBid, highBid, competition} }；查询整体失败返回 {}
  */
 async function fetchKeywordMetrics(keywords, cfg) {
   if (!keywords || keywords.length === 0) return {};
 
   const accessToken = await getAccessToken(cfg);
-
-  const headers = {
-    'Authorization': `Bearer ${accessToken}`,
-    'developer-token': cfg.developerToken,
-    'Content-Type': 'application/json'
-  };
-  // login-customer-id：developer token 所属经理账号（MCC）编号，查询子账号时需要；去掉横杠
-  if (cfg.loginCustomerId) {
-    headers['login-customer-id'] = String(cfg.loginCustomerId).replace(/-/g, '');
-  }
-
+  const headers = buildHeaders(accessToken, cfg);
   const cid = String(cfg.customerId).replace(/-/g, '');
   const result = {};
 
@@ -54,11 +143,10 @@ async function fetchKeywordMetrics(keywords, cfg) {
       pageSize: 10000
     };
 
-    // 依次尝试各 API 版本，遇到下线（404/400）自动降级
+    // 依次尝试各 API 版本与路径写法，404/400 自动降级
     let data = null;
     let lastError = null;
-    for (const version of API_VERSIONS) {
-      const url = `https://googleads.googleapis.com/${version}/customers/${cid}/keywordPlanIdeas:generateKeywordIdeas`;
+    for (const url of urlCandidates(cid)) {
       try {
         const resp = await axios.post(url, body, { headers, timeout: REQUEST_TIMEOUT });
         data = resp.data;
@@ -67,7 +155,7 @@ async function fetchKeywordMetrics(keywords, cfg) {
       } catch (error) {
         lastError = error;
         const status = error.response && error.response.status;
-        // 仅版本下线类错误才降级重试，鉴权/权限错误直接结束
+        // 仅版本/路径不存在类错误才降级重试，鉴权/权限错误直接结束
         if (status !== 404 && status !== 400) break;
       }
     }
@@ -98,4 +186,4 @@ async function fetchKeywordMetrics(keywords, cfg) {
   return result;
 }
 
-module.exports = { fetchKeywordMetrics };
+module.exports = { fetchKeywordMetrics, listAccessibleCustomers };
