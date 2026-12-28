@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "timestamp": "2026-12-20T05:22:06.813Z",
+  "date": "2026-12-28",
+  "timestamp": "2026-12-28T07:01:55.898Z",
   "brands": [
     {
       "id": "000ca4c9-f562-4b7d-9b0b-42d1b0b03d63",
@@ -125,8 +125,8 @@
       "id": "01f99b40-a39d-46ab-9a8c-219df299bc8c",
       "name": "Skrizcable",
       "url": "",
-      "bio": "",
-      "image": ""
+      "bio": "Skrizcable is part of the Huanchain family of brands, specializing in practical power solutions for homes, gardens, and outdoor projects.\n\nOur featured 16/3 Black Outdoor Extension Cord is a versatile choice for backyard lighting, seasonal decorations, and everyday DIY projects.\n\nEarn 15% commission on our featured product, with sample opportunities and flexible partnership terms available.",
+      "image": "https://levanta-public.s3.amazonaws.com/5nOJjoJO4C2kJM9dGa"
     },
     {
       "id": "023347c0-59e9-4c8d-871a-87db4d448545",
@@ -608,8 +608,8 @@
       "id": "0878ec66-b8bb-4203-b2d2-9f0f3c222d6f",
       "name": "Nutrice Store",
       "url": "",
-      "bio": "Nutrice offers practical, easy-to-use home appliances for modern families, including handheld garment steamers and air fryer ovens sold on Amazon US. We focus on compact design, simple operation and reliable everyday performance. We partner with home, kitchen, laundry-care and lifestyle creators for honest demos, real-use reviews and everyday-lifestyle content. Approved creators receive product details and affiliate links to promote our Amazon listings.",
-      "image": ""
+      "bio": "Nutrice sells practical home appliances on Amazon US, including 3-in-1 handheld steamers and air fryer ovens. The featured steamer is priced around $69 and holds a 4.7-star rating. Steamers combine steam, suction and dry ironing with fast heat-up; ovens support quick everyday meals. Approved creators earn a 15% commission. We partner with home, kitchen, laundry-care and lifestyle creators for honest demos and real-use reviews. Approved creators get product details and affiliate links.",
+      "image": "https://levanta-public.s3.amazonaws.com/ezm2cPjUTIgnagtza4"
     },
     {
       "id": "087d056b-2af2-4508-b92e-73eff6206092",
@@ -941,6 +941,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/TDUE4sR5COsKeAigOY"
     },
     {
+      "id": "0e349845-bf5c-45ae-add1-01beb2b8f297",
+      "name": "Berrynest direct store",
+      "url": "",
+      "bio": "",
+      "image": "https://levanta-public.s3.amazonaws.com/KdbCP2Z8OCAyLxT7an"
+    },
+    {
       "id": "0e3c2cf2-4ae0-4fd2-a1f0-a5ab39590e61",
       "name": "DeDyte",
       "url": "",
@@ -1002,6 +1009,13 @@
       "url": "",
       "bio": "Bulletproof offers artisan coffee roasts, functional coffees, and delicious mix-ins like MCT oil, collagen, and prebiotic fiber. With 1.41M units sold YTD on Amazon (+20% YoY), a 4.39 average rating, and products with 30,000+ reviews and badges like “Overall Pick,” we’re a proven customer favorite. We deliver great taste plus benefits for focus, energy, and gut health.",
       "image": "https://levanta-public.s3.amazonaws.com/uadODpkVQHfHlLkdid"
+    },
+    {
+      "id": "0f98c959-b47b-4409-afc2-2cf8a36adfb0",
+      "name": "SPA LUXETIQUE-HWY",
+      "url": "",
+      "bio": "We’re Spa Luxetique, creators of thoughtfully crafted luxury bath & self-care products! Over 1,000,000 units sold on Amazon, loved by 1,000,000+ users, with 100k+ reviews and a steady 4.6+ star rating. Popular in 100+ countries, earning 100MM+ views across TikTok, Instagram and YouTube.\nWe’re actively seeking long-term creator partners. Qualified creators get free samples, exclusive custom commissions and performance incentives to boost your earnings. Reach out to collaborate!",
+      "image": "https://levanta-public.s3.amazonaws.com/PIUgHsjeGRWY7anoXw"
     },
     {
       "id": "0f9e98a6-45ca-47d1-891e-49486c0924fd",
@@ -1119,7 +1133,7 @@
       "id": "11edf504-e240-4d7c-8159-227a218139ff",
       "name": "TTolbi",
       "url": "",
-      "bio": "TTolbi: The Way to Perfection. Stretch and training gear for dancers and athletes\n\n🩰 Ballet stretch bands with foot mini loop\n🦵 Leg stretcher door straps with resistance band\n💫 Turning boards for ballet and ice skating\n🤸 Great for splits, flexibility, ballet, dance, cheer, and yoga",
+      "bio": "#1 Best Seller in Ballet Equipment\n\n💜 TTolbi: The Way to Perfection. Stretch and training gear for dancers and athletes\n\n🩰 Ballet stretch bands with foot mini loop\n🦵 Leg stretcher door straps with resistance band\n💫 Turning boards for ballet and ice skating\n🤸 Great for splits, flexibility, ballet, dance, cheer, and yoga",
       "image": "https://levanta-public.s3.amazonaws.com/4D4aM8LCXInSRUWU3r"
     },
     {
@@ -1403,6 +1417,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/9Pjwp5FJVFJ5YPTVW0"
     },
     {
+      "id": "156c2336-a16f-47d9-9bd7-a104cb055306",
+      "name": "KimChi Chic",
+      "url": "",
+      "bio": "Born from the stage, refined for real life. KimChiChic Beauty is the makeup line from KimChi, the drag artist and RuPaul's Drag Race Season 8 finalist. Its best seller, Puff Puff Pass, is a cult-favorite set-and-bake powder with over 3 million pieces sold. Finely milled with rice powder and vitamin E, it blurs like a filter and fights creases, shine and flashback. It comes in 7 shades and three sizes (Mini Me, Regular and Giant), and it's PETA-certified vegan and cruelty-free.\n",
+      "image": "https://levanta-public.s3.amazonaws.com/kBejgb6Mj93E0X8zQD"
+    },
+    {
       "id": "15ab28ae-5236-4802-b11a-e0d7f99736b3",
       "name": "Stoic Pets (Wise Doggo / Little Scratchers)",
       "url": "https://www.amazon.com/dp/B0CBF64Y24",
@@ -1533,7 +1554,7 @@
       "name": "Broaddict",
       "url": "",
       "bio": "BROADDICT is built by Bronco enthusiasts for the Bronco community. We design practical, easy-to-install Bronco accessories for daily driving, family trips, camping, and off-road adventures.",
-      "image": ""
+      "image": "https://levanta-public.s3.amazonaws.com/9LKln9zvwogxYXoOvo"
     },
     {
       "id": "17ae2a7a-1a65-4bde-8e78-ee26200d64f8",
@@ -1714,7 +1735,7 @@
       "id": "1add6a60-c4e8-426d-b1fb-51d036ee7fc5",
       "name": "Sinol Viral Defense - USA",
       "url": "",
-      "bio": "Fast-growing, 100% all-natural nasal spray that protects against airborne germs and contaminants. Strong ratings (4.6★) and high repeat usage. \n\nBuilt by Sinol, a globally trusted brand with 100K+ customers, this product already performs in retail.",
+      "bio": "Fast-growing, 100% all-natural nasal spray brand. We have two products:\n1) Sinol Viral Defense: protects against airborne germs and contaminants. Strong ratings (4.6★) and high repeat usage. \n2) Sinol Decongestant: instant decongestion in seconds. New product, has great traction.\n\nBuilt by Sinol, a globally trusted brand with 100K+ customers, this product already performs in retail.",
       "image": "https://levanta-public.s3.amazonaws.com/S1lWkOhdAqsOQUixJy"
     },
     {
@@ -1821,13 +1842,6 @@
       "url": "",
       "bio": "Founded in 2005, wepioneered the world’s first 100% cotton disposable face towel, redefining everyday skincare hygiene. Made from premium, biodegradable cotton fibers with no synthetic materials or unnecessary additives, our products are exceptionally soft, highly absorbent, and gentle on sensitive skin. For over 20 years, Winner has been dedicated to delivering pure, natural, and sustainable care solutions that bring greater comfort, confidence, and peace of mind to everyday routines.",
       "image": "https://levanta-public.s3.amazonaws.com/0eUkQvJowDrbvo6D67"
-    },
-    {
-      "id": "1cbfafa2-642d-4f6b-a2ef-f962029a35f1",
-      "name": "HolyEye",
-      "url": "",
-      "bio": "HolyEye creates easy-to-use cameras for everyday creators, travelers, and families. We focus on simple shooting, flexible recording, and clear image quality, helping you capture life as it happens and share every moment with ease.",
-      "image": "https://levanta-public.s3.amazonaws.com/1cqAZv2ltMcsvjHIOF"
     },
     {
       "id": "1cd8a3ff-cd0a-4ac3-b6ec-e21c34a1be30",
@@ -2250,13 +2264,6 @@
       "image": ""
     },
     {
-      "id": "224f476b-e823-4f23-8b49-a19b3f1626dc",
-      "name": "Santiny",
-      "url": "",
-      "bio": "Founded in 2021, Santiny provides women and girls with activewear for golf,  tennis, running, and everyday use, but we're more than just that.\nSantiny focuses on using soft fabrics to provide a comfortable living environment for your body, We are also committed to crafting clothing in a variety of colors that will trigger positive emotions.  We are happy to provide samples and codes to help you effectively review and promote our products. \nhttps://www.instagram.com/santinywomen/",
-      "image": "https://levanta-public.s3.amazonaws.com/K5oZK8g8tjDtUh9BLX"
-    },
-    {
       "id": "22534059-7194-4fe4-8b5e-8bc3f91feb88",
       "name": "Linglisuy",
       "url": "",
@@ -2488,13 +2495,6 @@
       "image": ""
     },
     {
-      "id": "268015a1-f436-47e7-a892-5ccf3316669e",
-      "name": "Chugwater Chili",
-      "url": "",
-      "bio": "Chugwater Chili Corporation proudly produces all-natural, gluten-free seasonings made without MSG or preservatives. Our signature chili seasoning is known for its exceptional flavor and family-friendly appeal—a delicious chili that even kids love. All of our seasonings are highly rated and have received numerous awards for their outstanding taste and quality. With a commitment to great flavor and quality ingredients, Chugwater Chili brings a little Wyoming flavor to kitchens across the country.",
-      "image": "https://levanta-public.s3.amazonaws.com/nj80GevzeZDz4TmN2a"
-    },
-    {
       "id": "26ad3eb1-29f4-449e-a8b5-aa888c2cd831",
       "name": "CINCOM",
       "url": "",
@@ -2507,6 +2507,13 @@
       "url": "",
       "bio": "Everything Mary makes crafting, sewing, and organizing easier with thoughtfully designed storage solutions. From rolling sewing machine cases to craft organizers, our products help crafters keep supplies organized at home and on the go.\n\nFocused on quality, functionality, and creativity, Everything Mary helps turn clutter into calm so makers can spend more time doing what they love. Our products are available at leading retailers, including Walmart, Michaels, and Hobby Lobby.",
       "image": "https://levanta-public.s3.amazonaws.com/kAKATF3wVLmFlD0Jr9"
+    },
+    {
+      "id": "26b95e68-6d21-432b-bdcb-6619bd8c7388",
+      "name": "Towmax",
+      "url": "",
+      "bio": "Towmax ist ein professioneller Hersteller von Zurrgurten und vertreibt seine Produkte über Amazon, Walmart sowie den eigenen Online-Shop. Mit einem jährlichen Amazon-Umsatz von über 10 Millionen Euro und Produktbewertungen von durchschnittlich 4,6 Sternen und mehr stehen wir für Qualität und Kundenzufriedenheit.\n\nWir bieten unseren Affiliate-Partnern eine attraktive Provision von 18 % für die Bewerbung unserer Produkte auf externen Plattformen und Websites.",
+      "image": "https://levanta-public.s3.amazonaws.com/6G2uiJWYq2GJmEwddD"
     },
     {
       "id": "26f52f88-b2c8-48ec-9165-8e93234794c0",
@@ -2681,6 +2688,13 @@
       "name": "Crystal Deals",
       "url": "",
       "bio": "",
+      "image": ""
+    },
+    {
+      "id": "2aec2796-8363-43db-8a24-9f5d21ad8883",
+      "name": "Kuli Kuli Foods",
+      "url": "",
+      "bio": "Kuli Kuli is a superfood brand built around moringa, the nutrient-dense plant we've championed since launching in 2014. Founded by Lisa Curtis, we make moringa and other superfood powders, gummies, lattes, and drink mixes for real-life routines. As a Public Benefit Corporation, we work with small grower communities because we believe in nourishing you and nourishing the world. Share real, honest content, keep it fun, and skip medical claims.",
       "image": ""
     },
     {
@@ -3132,25 +3146,11 @@
       "image": "https://levanta-public.s3.amazonaws.com/sDbGNGvTuREQNHIufw"
     },
     {
-      "id": "31aca136-6224-4fb9-91d0-8c0b5837508a",
-      "name": "Eryntix",
-      "url": "",
-      "bio": "ERYNTIX-LANHAIRUITONG",
-      "image": "https://levanta-public.s3.amazonaws.com/wueeAmLy8h1CEMhJsQ"
-    },
-    {
       "id": "320fc53b-5c06-4ced-8077-55bf53b015cf",
       "name": "CHEF iQ",
       "url": "",
       "bio": "CHEF iQ is where smart cooking meets real results. With 700,000+ users and a top-rated, fan-favorite cooking app, we build connected kitchen appliances that make every step, prep, cook, and serve - smarter and easier. Our tech is designed to help creators shine: guided recipes, precision controls, sleek, modern design, and pro-level performance that deliver consistent, camera-ready results. CHEF iQ is more than a brand; it’s a growing community obsessed with better cooking through smarter tools.",
       "image": "https://levanta-public.s3.amazonaws.com/0bGYkfcmUkgNywxy0a"
-    },
-    {
-      "id": "3213d479-bbc8-4de6-bc99-8c18ef5b60d3",
-      "name": "RUNHOME",
-      "url": "",
-      "bio": "CURSOR FITNESS lineup includes walking pads, under-desk ellipticals, exercise bikes & more for pros to seniors. On Amazon US, their under-desk elliptical ranks top 5% — same for walking pads & exercise bikes. All maintain 4.2–4.5 stars from thousands of reviews, with multiple Amazon's Choice badges.",
-      "image": "https://levanta-public.s3.amazonaws.com/hOTZBPJbSXhcLLLkhK"
     },
     {
       "id": "322f320a-12d2-48a2-9c7d-e4de0757fce0",
@@ -3249,13 +3249,6 @@
       "url": "https://www.amazon.com/rove",
       "bio": "We are a growing tech-innovation startup company based in the USA. We are one of the leading Dash Cam brands in the US Market. ROVE strives for innovation in both hardware & software to offer a personalized experience. We started from our home garage in 2015 with a dream and dedication to design innovative dash cameras and bring them to life. At ROVE, our passion sets us apart. We don't just sell dash cams; we earn trust and satisfaction.",
       "image": "https://levanta-public.s3.amazonaws.com/xRZXBkekAuz3bBXPZc"
-    },
-    {
-      "id": "345fab41-d4f0-4c3c-ba7f-c9554e94dff5",
-      "name": "Newbealer",
-      "url": "",
-      "bio": "Newbealer is a global leader in high-quality steam systems, operating in over 30 countries. We transform innovative steam technology into practical household solutions. \n﻿ \nWith nearly 20 years of expertise, Newbealer excels in steam-based products. Our diverse range of garment steamers and irons ensures that ironing becomes a comfortable and efficient task, making your life easier wherever you are. ",
-      "image": "https://levanta-public.s3.amazonaws.com/herZ5PNu8GqthnjuPo"
     },
     {
       "id": "347aebf1-a123-4eec-aeb3-c02db1ab9c28",
@@ -3534,8 +3527,8 @@
       "id": "38003ba8-443c-42f4-a013-1455b9269c19",
       "name": "On Occasion",
       "url": "",
-      "bio": "",
-      "image": ""
+      "bio": "Cozy movie nights, stocking stuffers, teacher gifts and holiday unboxings: On Occasion has a treat for every one of them. Our hot cocoa sets, gift towers and chocolate keepsakes are made to share on camera and off. Creators in food, family and gifting, let's make every moment an occasion together!",
+      "image": "https://levanta-public.s3.amazonaws.com/CvHUbV6wjnh3k9Q6Ej"
     },
     {
       "id": "38056f31-c251-4eb1-8f01-ad8e468a24c9",
@@ -4329,13 +4322,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/dG0IWNXC2DNSQzA7C2"
     },
     {
-      "id": "43f2404a-a64e-4703-be68-5d7e4bf02612",
-      "name": "SkillEase",
-      "url": "",
-      "bio": "SkillEase was founded in 2015 by a speech therapist and mom to create fun, research-based tools that help children build language and social emotional skills. Our award-winning games are trusted by educators and tested with tens of thousands of children, making learning fun while building emotionally healthy kids.",
-      "image": "https://levanta-public.s3.amazonaws.com/krEe7WIO2H7kLLy3HG"
-    },
-    {
       "id": "441c1cf3-5b25-4d42-91cc-40eceab9b7d5",
       "name": "AirDoctor",
       "url": "",
@@ -4351,7 +4337,7 @@
     },
     {
       "id": "44988071-3e29-425f-8fa1-ed10dfdaa9e9",
-      "name": "WANGYANING",
+      "name": "LadyRoad",
       "url": "",
       "bio": "",
       "image": ""
@@ -4756,6 +4742,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/a0oK7Lk3rGHgXBmr0a"
     },
     {
+      "id": "4b1c7b7b-6033-4e0f-9dc6-da52e6b2c197",
+      "name": "Marcelle",
+      "url": "",
+      "bio": "Now available in the U.S.! Marcelle is a trusted Canadian beauty brand with over 150 years of expertise in skincare and makeup. Combining science-backed formulas with gentle care, our hypoallergenic, fragrance-free and dermatologist-approved products are designed to deliver effective results while respecting even the most sensitive skin. From our iconic BB Cream to skincare favorites loved for generations, we believe beauty should always come with care - that's the beauty of caring.",
+      "image": "https://levanta-public.s3.amazonaws.com/NwlIRaqHX9m9UMNeCm"
+    },
+    {
       "id": "4b271269-28b2-42ac-9a21-a9c3beb4ee0d",
       "name": "Session",
       "url": "",
@@ -4852,6 +4845,20 @@
       "url": "",
       "bio": "",
       "image": ""
+    },
+    {
+      "id": "4c014ce1-dc04-43db-8995-be3c8c93d59f",
+      "name": "Squatty Potty",
+      "url": "https://www.amazon.com/stores/SquattyPotty/page/A21BFD19-07D5-4A68-8496-7CEDA0869307",
+      "bio": "The #1 Way to #2!",
+      "image": "https://levanta-public.s3.amazonaws.com/TXp8orIo6bt0W0vNnY"
+    },
+    {
+      "id": "4c052b93-b199-4b68-a353-1e773d901e8d",
+      "name": "Goujxcy",
+      "url": "",
+      "bio": "",
+      "image": "https://levanta-public.s3.amazonaws.com/TnbRg0bpbJJp5R0EsX"
     },
     {
       "id": "4c0f6762-ce30-4197-a4d0-9deb5f0b6c59",
@@ -4985,6 +4992,13 @@
       "url": "",
       "bio": "For more than 40 years, Miracle of Aloe has been dedicated to creating high-performance skincare products powered by nature’s most remarkable botanical: ultra-concentrated Aloe vera. Our formulas are crafted with exceptional purity, featuring our signature UltraAloe® gel—processed to deliver maximum potency, soothing relief, and visible results. Trusted by millions, Miracle of Aloe blends science, integrity, and uncompromising quality to help people feel better in their skin, every day.",
       "image": "https://levanta-public.s3.amazonaws.com/WWRy1X3qKm9x4W0e0L"
+    },
+    {
+      "id": "4d4e900a-80b3-4c93-98ad-bbb8354bc37c",
+      "name": "Nikoglly-Zyf",
+      "url": "",
+      "bio": "Hi there!\nWe're Nikoglly, a fast‑growing security camera brand on Amazon. Our top‑selling wireless security cameras hold a solid 5⭐rating with over 400+ monthly sales.\n\nWe are offering 20% commission plus frequent promotional deals to boost your conversion. Our cameras fit perfectly with home security, smart home, family‑safety‑focused audiences.\n\nWould love to partner with you!",
+      "image": "https://levanta-public.s3.amazonaws.com/EVv5HxelAhXFOF6n5W"
     },
     {
       "id": "4d583dd5-c142-4903-bf74-dd57f57cb110",
@@ -5442,13 +5456,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/DDeZ2b1CbVtE0LxvP6"
     },
     {
-      "id": "5363239f-e7cc-45a6-a987-3776b3a916c2",
-      "name": "Stock Your Home",
-      "url": "",
-      "bio": "At Stock Your Home, we’re excited to collaborate with creators who love home organization, style, and functionality. Our high-quality essentials help make everyday living easier, and we’re eager to partner with you to showcase these products to your audience in fun and inspiring ways. Let’s create something amazing together!",
-      "image": "https://levanta-public.s3.amazonaws.com/q0SfAozviTbypVgfu1"
-    },
-    {
       "id": "537a1039-1b05-4fad-9696-c8fa17b397e0",
       "name": "B&A Technologies",
       "url": "https://www.amazon.com/stores/Bnext/page/9C0F60DE-4622-404C-8F0C-A083F79C9CF0",
@@ -5886,7 +5893,7 @@
       "id": "59aea7dc-14a3-4452-9357-59b5d126b923",
       "name": "YFCX-US",
       "url": "",
-      "bio": "",
+      "bio": "Vacbird is a leading storage and organization brand trusted by customers worldwide. Specializing in innovative space-saving solutions, we help travelers, families, and everyday organizers maximize storage and simplify daily life. With over 100,000 monthly sales across Amazon and TikTok Shop, our products are recognized for category-leading innovation, strong customer satisfaction, and high conversion performance. We welcome creators for long-term partnerships and growth.",
       "image": "https://levanta-public.s3.amazonaws.com/bkAbydBsqRNz4jlybo"
     },
     {
@@ -5909,13 +5916,6 @@
       "url": "",
       "bio": "At Batiste™, we want you to live your best life between washes. That’s why we create quick, easy, and effective solutions for beautiful hair. With a formula for every hair type, and a scent for every mood, there’s a product for YOU. Batiste Dry Shampoo instantly makes your hair look clean, fresh, and with added body and texture by removing oil.\n",
       "image": "https://levanta-public.s3.amazonaws.com/nsNrkKy8H45j86fNAn"
-    },
-    {
-      "id": "5a0e04fb-98a4-49e2-b271-be292100d3a6",
-      "name": "FENAS",
-      "url": "",
-      "bio": "FENAS Brand Concept\n\nQuality is one of the core values at FENAS. We relentlessly pursue excellence to ensure that our products meet the highest standards in performance, durability, and reliability.\n\nWe understand that customers are the key to our success. Therefore, FENAS always listens to customer needs and feedback, actively engages in their projects, and provides personalized solutions.",
-      "image": "https://levanta-public.s3.amazonaws.com/7qLbwp5a7NCcvXw0QV"
     },
     {
       "id": "5a0ea085-dd05-474a-aa8e-722fdcd13738",
@@ -6114,6 +6114,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/BCcjHsWf2uOjf0IZ4d"
     },
     {
+      "id": "5ca7c21a-81e8-4c53-8b4b-6c61ac445205",
+      "name": "FanZhou",
+      "url": "",
+      "bio": "",
+      "image": ""
+    },
+    {
       "id": "5cbe9ffd-d575-416a-ba0c-95f4967e4e13",
       "name": "Bond Touch (USA)",
       "url": "",
@@ -6203,13 +6210,6 @@
       "url": "",
       "bio": "",
       "image": ""
-    },
-    {
-      "id": "5e31f774-1fb5-4369-9e67-d5c48e25adbd",
-      "name": "Halo42",
-      "url": "",
-      "bio": "At Halo42, we believe skincare is more than a routine—it’s a ritual of self-love and healing. By combining the artistry of luxury beauty with the transformative power of wellness, we’ve created products that do more than nourish your skin; they inspire you to rise above life’s challenges and embrace your natural beauty. Halo42 is more than a skincare brand; it’s a movement to help people rediscover themselves, heal, and shine—because true beauty begins with wellness.",
-      "image": "https://levanta-public.s3.amazonaws.com/A9qgJ0pfr83S5KsHM0"
     },
     {
       "id": "5e34ae83-9b04-4d65-80c7-5fcf72c4059d",
@@ -6504,6 +6504,13 @@
       "url": "",
       "bio": "At Kiwibit, we believe nature is closer than you think — quietly unfolding in everyday moments. From a bird landing in your backyard to the gentle flutter of wings, every detail comes alive in stunning 4K with AI recognition. Built with IP65 durability and easy setup, Kiwibit lets you live view, replay, control, and collect moments in your Bird Gallery. Turn your backyard into a serene Smart Nature Theater to enjoy with loved ones.",
       "image": "https://levanta-public.s3.amazonaws.com/9wfOMG9YPofotI9D6g"
+    },
+    {
+      "id": "6328d297-44cd-4f8a-ba7e-e1b58a1d29c5",
+      "name": "GaoYuanZhiXing",
+      "url": "",
+      "bio": "",
+      "image": ""
     },
     {
       "id": "632a5c10-50c4-435b-ae80-8efd0b7c36ad",
@@ -6832,7 +6839,7 @@
       "name": "JHUA TRADE",
       "url": "",
       "bio": "",
-      "image": ""
+      "image": "https://levanta-public.s3.amazonaws.com/tDyHVa24d2HwmwU9hv"
     },
     {
       "id": "682b8ffc-518a-47c0-8c4a-bef53f263ad1",
@@ -7057,13 +7064,6 @@
       "url": "https://www.amazon.com/stores/NativeVanilla/page/B51878A9-3143-47BE-A619-FB542F7BDD5B",
       "bio": "Native Vanilla manufactures naturally farmed, sustainably sourced high quality vanilla products and flavors.\n\nWe strive to minimize intermediaries wherever possible to provide our customers with true Farm-to-Table products.\n\nOur products are enjoyed by consumers and the food industry for their unparalleled flavor. ",
       "image": "https://levanta-public.s3.amazonaws.com/eTRz6edRXRdqugFNjB"
-    },
-    {
-      "id": "6c64e640-2747-4ccf-b906-dd4f101f788f",
-      "name": "Ukoke",
-      "url": "",
-      "bio": "",
-      "image": ""
     },
     {
       "id": "6ca2d1df-07e4-495c-9f16-7156fde8832d",
@@ -7605,13 +7605,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/j8VmnIIMIScM3zqVQq"
     },
     {
-      "id": "74d6e06a-6771-480e-a95a-1e501fc7bf1d",
-      "name": "Makony",
-      "url": "",
-      "bio": "",
-      "image": "https://levanta-public.s3.amazonaws.com/XU4mlHlrEHuwWT5gGm"
-    },
-    {
       "id": "74eccd43-94bb-490c-9e32-a53a65e76522",
       "name": "Delore",
       "url": "",
@@ -7997,6 +7990,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/gDbc7xHwjGS890elbT"
     },
     {
+      "id": "7c2a792b-bfde-4e16-af0e-f08407f71b40",
+      "name": "Skindinavia",
+      "url": "",
+      "bio": "In 2005, Allen Goldman set out to solve a problem every makeup artist knew: keeping makeup fresh through heat, humidity, and long hours. With expert chemists, he created Skindinavia's Makeup Finishing Spray, patented its cooling technology, and built it into the best-selling setting spray of all time. In 2025, that partnership ended unexpectedly. Allen chose transparency, standing behind the product he spent two decades building, and earning customer trust one relationship at a time.",
+      "image": "https://levanta-public.s3.amazonaws.com/V3zO8gJ6350BgUvnOv"
+    },
+    {
       "id": "7c2aad11-dca6-4975-b518-467aca744a43",
       "name": "Liwunon-US Top Seller",
       "url": "",
@@ -8149,13 +8149,6 @@
       "url": "",
       "bio": "The core concept of the xddias brand is to create a home gym. We are committed to manufacturing fitness equipment that is suitable for family space and multifunctional, enriching your home gym.\nGet gym-quality results without leaving your house. Seriously!",
       "image": "https://levanta-public.s3.amazonaws.com/9rXU406fqNoGga3LlO"
-    },
-    {
-      "id": "7ee08b52-2610-46af-976a-42be4a2176f9",
-      "name": "The Ayurveda Experience",
-      "url": "",
-      "bio": "Ancient rituals, modern results. The Ayurveda Experience creates Ayurveda-inspired skincare and haircare powered by herbs and botanical oils. Share the glow with your audience and earn on every sale.",
-      "image": "https://levanta-public.s3.amazonaws.com/rbg4WT7kBiWbaC8YMw"
     },
     {
       "id": "7eef451c-b248-49c5-badd-1b01e54d6de5",
@@ -8921,6 +8914,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/Xoe8qa5wcTWUf4msLK"
     },
     {
+      "id": "8af9a0f7-85b1-497f-b614-3cc043bde36f",
+      "name": "Keranique",
+      "url": "https://www.amazon.com/keranique",
+      "bio": "Keranique is a women's hair brand offering a simple three-step system for thinning, lifeless hair. Its Hair Regrowth Treatment with Minoxidil works by reversing miniaturization, prolonging hair growth, and stimulating blood flow in the scalp. With outstanding results for all ages and hair types, Keranique is the advanced solution for achieving fuller, more voluminous hair.",
+      "image": "https://levanta-public.s3.amazonaws.com/KJj3ewlgwuAiNHNRlN"
+    },
+    {
       "id": "8b20183c-c025-44b4-bce4-9d5e6a7fb4ff",
       "name": "Belloccio",
       "url": "",
@@ -9219,7 +9219,7 @@
       "name": "WOLFBOX",
       "url": "",
       "bio": "WOLFBOX is a leader in the car recorder industry and a developer of products in the automotive accessories category. The company was founded in 2019 and is rapidly becoming a global leader in automotive parts manufacturing technology, faithfully providing quality and ultimate service to customers",
-      "image": "https://levanta-public.s3.amazonaws.com/5fXqD0sT9I8Ky7k9YG"
+      "image": "https://levanta-public.s3.amazonaws.com/14e3IHcd0uWBtrDdJs"
     },
     {
       "id": "902786ef-e95d-46c1-b2ea-e065caaf81c1",
@@ -9414,8 +9414,8 @@
       "id": "937f8372-9353-4776-b082-5e43804196f6",
       "name": "Deluwire",
       "url": "",
-      "bio": "",
-      "image": ""
+      "bio": "Deluwire is a personal care brand under Huanchain, dedicated to making everyday skincare simpler and more convenient.\n\nOur soft, absorbent disposable face towels are designed for daily cleansing, makeup removal, and personal care at home or on the go.\n\nWe welcome beauty, skincare, and lifestyle creators to explore our products and build long-term partnerships with us.",
+      "image": "https://levanta-public.s3.amazonaws.com/04U3Mrl7ftd0ihoypI"
     },
     {
       "id": "9396d038-1b43-4a68-a28b-59a25ed021e1",
@@ -9472,6 +9472,13 @@
       "url": "",
       "bio": "SKAURA™'s patented handle is engineered around proprioception for total control other razors can't match, delivering a closer shave with dramatically fewer nicks and irritation on sensitive skin. Named one of TIME's Best Inventions of 2026, Men's Health's Best Shaving Kit, and Women's Health's Best Razor.",
       "image": "https://levanta-public.s3.amazonaws.com/QxNyi9BECzzS6Rdfy3"
+    },
+    {
+      "id": "94040e14-05c1-45fa-a710-4bea6dc080d5",
+      "name": "innofar",
+      "url": "",
+      "bio": "Vacbird is a leading storage and organization brand trusted by customers worldwide. Specializing in innovative space-saving solutions, we help travelers, families, and everyday organizers maximize storage and simplify daily life. With over 100,000 monthly sales across Amazon and TikTok Shop, our products are recognized for category-leading innovation, strong customer satisfaction, and high conversion performance. We welcome creators for long-term partnerships and growth.",
+      "image": "https://levanta-public.s3.amazonaws.com/bkAbydBsqRNz4jlybo"
     },
     {
       "id": "9419c6eb-884c-4d46-9642-bed1977540b4",
@@ -10146,13 +10153,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/ZwiFutADjZ7qPcwxJA"
     },
     {
-      "id": "9ddd9d14-195c-4209-87d7-130d2d5361ed",
-      "name": "Hazli Collection",
-      "url": "",
-      "bio": "",
-      "image": "https://levanta-public.s3.amazonaws.com/WSK8JgrOqjnhn9X1q3"
-    },
-    {
       "id": "9ddeb718-66be-42fa-9ed6-206d5541b9bf",
       "name": "Grüns",
       "url": "",
@@ -10272,6 +10272,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/Mqdp6XWLYr0benrzoL"
     },
     {
+      "id": "9ffc0d0d-6274-44ee-87d8-41d6e6555ce7",
+      "name": "Henf",
+      "url": "",
+      "bio": "Welcome to Henf! – Elevate Your Home, Elevate Your Earnings!\n\n💰 Earn $30–$200+ Per Sale!\n\nWe offer premium, stylish furniture with quality craftsmanship and modern designs.\n\n🔥 Popular Products on Amazon!\n\n✨ Explore our extensive product collection, with new designs developed and added every month. More choices for creators and their audiences!\n\n🤝 No Follower Minimum – Creators of All Sizes Welcome!\n\nJoin Henf and grow with us!",
+      "image": ""
+    },
+    {
       "id": "a0202d02-f302-4713-a09b-f05bc5b272d1",
       "name": "Ongo Energy",
       "url": "",
@@ -10349,13 +10356,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/uyaHqWw5QleSQHiTDa"
     },
     {
-      "id": "a0c8aef1-f7d7-4492-a23a-01e0fbfaf0e2",
-      "name": "SLOPEHILL (PET)",
-      "url": "",
-      "bio": "SLOPEHILL is committed to providing customers with quality, premium and practical pet products at reasonable prices.\n\nWe focus on high-quality pet products.\nWe regard pets as our own family members and are dedicated to offering them a healthier life, so that your family is full of happiness. We have a professional design team and experienced manufacturers, allowing your pet to grow up happily and enjoy a great life!",
-      "image": "https://levanta-public.s3.amazonaws.com/OsUtPaR0gd3DAQScT2"
-    },
-    {
       "id": "a0e99235-9d3a-4bf9-acea-b11f95dd33c5",
       "name": "Apollo Pet",
       "url": "",
@@ -10402,7 +10402,7 @@
       "name": "Willit Sports",
       "url": "",
       "bio": "Born from a vision to integrate the spirit of nature into daily life, Willit crafts exceptional sportswear that supports, inspires, and evolves with the diverse needs of sports enthusiasts across the globe.",
-      "image": "https://levanta-public.s3.amazonaws.com/89NApDd95QtiwxShBt"
+      "image": "https://levanta-public.s3.amazonaws.com/LxswOE5JdgxzhWUQpA"
     },
     {
       "id": "a17966de-76d4-414e-88f6-80a3f42d2a46",
@@ -10646,8 +10646,8 @@
       "id": "a5e69ae1-49f4-4035-8285-be79caa2eae3",
       "name": "La Nouba",
       "url": "",
-      "bio": "",
-      "image": ""
+      "bio": "Meet La Nouba: Belgian sugarless treats that bring the party without the sugar. Our pink-and-white marshmallows have no added sugar, are low carb, fat free and gluten free, perfect for hot cocoa, s'mores and snacking. Calling keto, diabetic-friendly, food and family creators: let's make sweet moments guilt-free together!",
+      "image": "https://levanta-public.s3.amazonaws.com/V5BdYjNVxhWT7zJPFa"
     },
     {
       "id": "a5f762de-0853-4fd8-a1d1-7231e725c250",
@@ -10893,13 +10893,6 @@
       "url": "",
       "bio": "",
       "image": ""
-    },
-    {
-      "id": "a9831a2f-6c07-4623-b7cb-83b83e22f0ed",
-      "name": "GSI",
-      "url": "",
-      "bio": "Built for the field. Built to last.\n\nSince 2018, GSI has designed and manufactured field-ready training equipment made for coaches, PE teachers, therapists, parents, and athletes. By selling factory-to-consumer, we cut out the extra markups and keep quality high and prices fair.\nToday, thousands of coaches and families trust GSI gear, backed by 4,000+ verified Amazon reviews.",
-      "image": "https://levanta-public.s3.amazonaws.com/WJbgk2lpi2gejuldCc"
     },
     {
       "id": "a98b092c-eb57-4298-935c-52ffbac6240f",
@@ -11266,6 +11259,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/Fgn5eMTPMCd0swP5ZO"
     },
     {
+      "id": "af343531-6baf-4086-a96b-cac698b5b93a",
+      "name": "Henf",
+      "url": "",
+      "bio": "",
+      "image": ""
+    },
+    {
       "id": "af45ee72-f5f9-4cef-8cbc-6b497915a46f",
       "name": "Skin Grip",
       "url": "",
@@ -11299,13 +11299,6 @@
       "url": "",
       "bio": "WJX Tattoo is a focused tattoo cartridge needle brand built for working tattoo artists who know exactly what configuration they need. As part of the same manufacturing group behind Mast Tattoo, WJX offers precision cartridge needles across three clear product lines: Ultra for bugpin and fine-line work, Ultimate for long-taper precision and shading, and Standard/Wonder for value-focused daily practice.",
       "image": "https://levanta-public.s3.amazonaws.com/i3FNWEqbbCdswr8nEt"
-    },
-    {
-      "id": "afc193fa-8d72-4430-8f0d-276c2ba8709b",
-      "name": "Pemoon",
-      "url": "",
-      "bio": "Pemoon is a consumer electronics brand specializing in smart projectors for home entertainment and immersive viewing experiences.\n\nWith features such as wireless connectivity, automatic focus, and convenient streaming options on selected models, Pemoon makes big-screen entertainment more accessible and flexible. Its projectors are designed for a variety of settings, from cozy bedroom movie nights and home theaters to outdoor gatherings and family entertainment.",
-      "image": "https://levanta-public.s3.amazonaws.com/G0gmJK7xKjqsV5P1dk"
     },
     {
       "id": "afce854a-276a-4dc6-b03f-3b773fc1743a",
@@ -11418,13 +11411,6 @@
       "url": "",
       "bio": "AOFITEE – Amazon Best-Selling & High BSR Ranking Brand specializing in Dog Life Jackets, Dog Winter Coats and Dog Cones. We provide stylish, cozy and long-lasting apparel for your beloved pets. Trusted by thousands of pet owners, perfect for water activities, cold weather outings and daily casual wear.\n• WHY CHOOSE US?\n• Strong Market Performance: Over 99,000 units sold with annual GMV over $3.5 million on Amazon\n• High Conversion Rate: Average order value ranges from $19.99 to $45.99",
       "image": "https://levanta-public.s3.amazonaws.com/rZziNrZ6CRkaIXRLrX"
-    },
-    {
-      "id": "b214e1f1-6c9b-4fab-95e6-25b5cc51ed28",
-      "name": "ezpz",
-      "url": "",
-      "bio": "ezpz is a woman-owned and women-run small business founded by a mom entrepreneur. ezpz's mission is to provide mealtime solutions for first foods all the way to independent eaters. As such, all ezpz products are designed by a Pediatric Feeding Specialist and created to help babies, toddler and preschoolers meet key developmental feeding milestones. After all, family mealtime should be less about mess and more about fun!",
-      "image": "https://levanta-public.s3.amazonaws.com/P8NN0WVArGOvqnE1T9"
     },
     {
       "id": "b221127b-565b-40b1-8599-11d5505d793a",
@@ -11649,13 +11635,6 @@
       "url": "",
       "bio": "Flora Health is a heritage supplement brand with a legacy dating back to 1965, rooted in plant-based wellness and botanical science. With a broad lineup of probiotics, digestive enzymes, omega blends, and classic herbal formulas, Flora empowers people to support and nurture their health and daily well-being with clean, sustainably sourced ingredients. ",
       "image": "https://levanta-public.s3.amazonaws.com/q2EKW7CKpSo2AfriZo"
-    },
-    {
-      "id": "b588eca5-5dfe-44e9-93d8-286da134145a",
-      "name": "Yeasound Direct Store",
-      "url": "",
-      "bio": "HearAdvisor Expert Choice (A SoundGrade) ✅ - Top 2% of all OTC hearing aids tested ✅ - Best Value OTC (HearingTracker) ✅ - 60dB Full-On Gain ✅ - Auracast Enabled  ✅ - Receiver-in-Canal (RIC) Design ✅ - IPX8 waterproof ✅ - Tinnitus Relief - 6 Built-In White Noise Options ✅ - 92 Hours Long-Lasting ✅ - AI Powered Noise Reduction & Speech Enhancement ✅ - Bluetooth Calls & Music Enabled ✅ - Comfortable & Invisible ✅ - Yeasound is an audio technology company with over 20 years of experience",
-      "image": "https://levanta-public.s3.amazonaws.com/LqZgg2kIt5ci6l9RJj"
     },
     {
       "id": "b5bfeb28-e11d-43af-8f69-b443805b23c7",
@@ -12400,13 +12379,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/IKejBSUxIPIi9e6kmW"
     },
     {
-      "id": "c0ea2286-0567-489c-aca6-18a654d2569f",
-      "name": "RTTY",
-      "url": "",
-      "bio": "",
-      "image": "https://levanta-public.s3.amazonaws.com/IpWZrx5fDxP4RYyFe0"
-    },
-    {
       "id": "c10e7927-fd2f-4a2c-b90d-60f82e0e8df2",
       "name": "Honeydew Sleep",
       "url": "",
@@ -12573,13 +12545,6 @@
       "url": "",
       "bio": "CloSYS is the gentlest oral care brand on the market and is designed for patients with sensitive mouths and gums. All CloSYS products use a patented formula that’s highly effective and extremely gentle without being harsh or irritating to the mouth, teeth, or gums.\n\nCloSYS products are pH balanced to match a healthy mouth and always alcohol-free, sulfate-free, triclosan-free, non-staining, non-irritating.",
       "image": "https://levanta-public.s3.amazonaws.com/RoCH5v7a577qDUFwOp"
-    },
-    {
-      "id": "c45e899c-eb18-4d49-b91d-1a8eccba585d",
-      "name": "SAILUN",
-      "url": "",
-      "bio": "SAILUN is a leading home organization brand dedicated to transforming living spaces with high-quality, practical storage solutions. Proudly holding a solid 5-star rating on amazon.com, we combine exceptional durability with stylish designs to deliver unparalleled customer satisfaction across the US.",
-      "image": "https://levanta-public.s3.amazonaws.com/WA6Ur91yZWh2HWLzTA"
     },
     {
       "id": "c473481f-ad11-4ccc-a76e-cfd4bbb81094",
@@ -13128,13 +13093,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/X7K1nF41CytW4QdfRE"
     },
     {
-      "id": "cd6ec9e3-3217-49ae-bc07-3b9e9479ae4d",
-      "name": "LOAAO",
-      "url": "",
-      "bio": "Welcome to LOAAO! As the #1 brand in the bathroom mirror category on Amazon, we leverage a robust R&D team and an extensive product line to create high-quality, cost-effective products. We look forward to having you join us!",
-      "image": "https://levanta-public.s3.amazonaws.com/jHG9YAOwt6v6l3sena"
-    },
-    {
       "id": "cd7d6607-f24f-404e-99d7-4f71951fc9be",
       "name": "TATTMUSE-3",
       "url": "",
@@ -13331,13 +13289,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/Ix4npevHDDeg6mLFHY"
     },
     {
-      "id": "d087c83e-2486-4f92-a6ee-338f82301ce0",
-      "name": "ShoulderDolly",
-      "url": "",
-      "bio": "ShoulderDolly is a top brand for material handling products. Our top product is the ShoulderDolly Moving Straps which is sold in over 7,000 stores worldwide. ShoulderDolly is a 2-person moving and lifting system often used by professionals and everyday people alike to lift heavy bulk items, furniture, and appliances easier, faster and safer. We partner with many people in the moving and delivery space or anyone that needs a hand making lifting easier. 26,000+ Reviews - 4.5 Stars",
-      "image": "https://levanta-public.s3.amazonaws.com/vrRkV4lBhtk2A5TlT1"
-    },
-    {
       "id": "d09e07f9-a328-482f-a3ea-fef146ffd0b8",
       "name": "Natural Factors",
       "url": "",
@@ -13453,7 +13404,7 @@
       "id": "d2449852-81e8-491d-8488-ebf567612f26",
       "name": "Huanchain",
       "url": "",
-      "bio": "",
+      "bio": "The Huanchain family of brands specializes in indoor and outdoor extension cords, heavy-duty power cords, RV and generator cords, and power accessories.\n\nFrom everyday home improvement to outdoor adventures, we provide practical power solutions for a wide range of applications.\n\nWe welcome creators, publishers, and affiliate partners with competitive commissions, product samples, and flexible collaboration opportunities.",
       "image": ""
     },
     {
@@ -13461,7 +13412,7 @@
       "name": "WOLFBOX-US",
       "url": "",
       "bio": "WOLFBOX — Founded in 2019; trusted by off-road enthusiasts for dash cams, jump starters, tire inflators, air dusters, running boards, and sunshades.",
-      "image": "https://levanta-public.s3.amazonaws.com/5fXqD0sT9I8Ky7k9YG"
+      "image": "https://levanta-public.s3.amazonaws.com/14e3IHcd0uWBtrDdJs"
     },
     {
       "id": "d2a72741-d3ad-4ae5-a7e9-93cc9d982aa6",
@@ -13650,7 +13601,7 @@
       "name": "WOLFBOX-AUTO",
       "url": "",
       "bio": "WOLFBOX is a leader in the car recorder industry and a developer of products in the automotive accessories category. The company was founded in 2019 and is rapidly becoming a global leader in automotive parts manufacturing technology, faithfully providing quality and ultimate service to customers",
-      "image": "https://levanta-public.s3.amazonaws.com/5fXqD0sT9I8Ky7k9YG"
+      "image": "https://levanta-public.s3.amazonaws.com/14e3IHcd0uWBtrDdJs"
     },
     {
       "id": "d5fe7955-a435-49be-b758-fe4d37856868",
@@ -13961,6 +13912,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/iIdiPSFac8M8mZnfDk"
     },
     {
+      "id": "da6824bc-0f59-4398-a3df-537edd22e1b4",
+      "name": "B'Cuz",
+      "url": "",
+      "bio": "B'Cuz life happens, and you need a snack to keep u going! Our chewy granola bites come in 7 flavors, from S'mores and Strawberry-Mallow to Mango Chili Lime and Maple Pecan, and they're all gluten free, dairy free and plant based with clean ingredients. Non-GMO Project Verified, women owned and made in the USA. Lunchbox, gym-bag and on-the-go creators, let's snack together!",
+      "image": "https://levanta-public.s3.amazonaws.com/ZV3tOJmWhoY730qhtk"
+    },
+    {
       "id": "da80509f-b4a4-4819-a979-029b2b236a0b",
       "name": "ALBEN PRODUCTS",
       "url": "",
@@ -14258,8 +14216,8 @@
       "id": "dda5cec3-2ab1-4206-b128-064c6292b54c",
       "name": "Garden Desserts",
       "url": "",
-      "bio": "",
-      "image": ""
+      "bio": "Classic puddings and Jel desserts, done naturally. Garden Desserts are vegan, gluten free, kosher and made with no artificial colors or flavors. We're looking for food, family and healthy-living creators to whip up something sweet with us. From our garden to yours!",
+      "image": "https://levanta-public.s3.amazonaws.com/ou5PnkVrFPT8seCngN"
     },
     {
       "id": "ddb521db-1df6-41d7-bf5f-6a220d0b6eb8",
@@ -14411,6 +14369,13 @@
     {
       "id": "dfbe1f2f-28d3-41ed-a248-be075c63e91b",
       "name": "shenghong US",
+      "url": "",
+      "bio": "",
+      "image": ""
+    },
+    {
+      "id": "dfbe52f9-ab78-454c-95da-f7a5bf1318e8",
+      "name": "THRONE SPORT COFFEE",
       "url": "",
       "bio": "",
       "image": ""
@@ -15018,6 +14983,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/wXG7FN83DLHKopo8E5"
     },
     {
+      "id": "e753125e-a7c2-4670-9acf-8d1186275af3",
+      "name": "BosleyMD",
+      "url": "",
+      "bio": "",
+      "image": ""
+    },
+    {
       "id": "e78947e5-0de8-4c16-b702-cec9a4d20c6f",
       "name": "OKNIFE",
       "url": "",
@@ -15359,6 +15331,13 @@
       "url": "",
       "bio": "**BILLCONCH | Smart Security & Proven Market Success**\n- Up to 15% commission & free samples available\n- Over 1 million units sold worldwide\n- 7,000+ units sold monthly\n- 15,000+ Amazon customer ratings\n- Consistent Amazon Best Seller performance in Gun Safes\n- Specializing in biometric safes and smart security solutions\n- Featured in leading media outlets\n- Industry-recognized certifications\n- Innovative technology, premium quality & competitive pricing\n- Strong year-round sales potential",
       "image": "https://levanta-public.s3.amazonaws.com/MjForv6B9owRhhPVkp"
+    },
+    {
+      "id": "ecaad1e8-e874-42ed-964a-eb93bce00e1a",
+      "name": "Seahill-US",
+      "url": "",
+      "bio": "Vacbird is a leading storage and organization brand trusted by customers worldwide. Specializing in innovative space-saving solutions, we help travelers, families, and everyday organizers maximize storage and simplify daily life. With over 100,000 monthly sales across Amazon and TikTok Shop, our products are recognized for category-leading innovation, strong customer satisfaction, and high conversion performance. We welcome creators for long-term partnerships and growth.",
+      "image": "https://levanta-public.s3.amazonaws.com/bkAbydBsqRNz4jlybo"
     },
     {
       "id": "ecc09414-9a0d-406b-b516-44ce6c93daad",
@@ -15788,6 +15767,13 @@
       "image": "https://levanta-public.s3.amazonaws.com/IhQYumyivBv5ghBaxk"
     },
     {
+      "id": "f49a5e5a-bdf3-4dd9-bece-9e8babba1ad5",
+      "name": "MianShang",
+      "url": "",
+      "bio": "FACEMADE is a leading face towel brand, consistently ranking in the BSR Top 20 with $10K+ in daily sales. Our oversized towels, generous counts, and iconic pink packaging make us stand out. Partner with a proven brand with strong sales potential!",
+      "image": "https://levanta-public.s3.amazonaws.com/EVzSaC83Blia0Kjb2S"
+    },
+    {
       "id": "f4aced1e-e5b0-49a9-830d-187ac5ce2a19",
       "name": "hadlook",
       "url": "",
@@ -15893,13 +15879,6 @@
       "image": "https://levanta-public.s3.amazonaws.com/Czykhr5XMxjpkJneWE"
     },
     {
-      "id": "f6ac27cb-6204-4c79-94ad-98090faf9afb",
-      "name": "Wanqueen",
-      "url": "",
-      "bio": "Wanqueen is a top-selling brand in Amazon’s mouse and rodent control category. With thousands of verified 4+ star reviews and a conversion rate above 20%, our products don’t just rank — they sell.\nHigh repeat purchase rate means real effectiveness: customers come back, and so do your commissions.\nWe offer 20% commission on every successful sale.\nIf you're looking for a proven, high-converting product with strong organic ranking and social proof, Wanqueen is your easiest choice.",
-      "image": "https://levanta-public.s3.amazonaws.com/yJKdhatIfc7gxVJvXJ"
-    },
-    {
       "id": "f719f296-3d8a-4397-b788-c8ff4bee12b5",
       "name": "Perfect Remedy",
       "url": "https://www.amazon.com/stores/PerfectRemedy/page/7C3F0BB8-6F4D-44F6-94C2-E3C87F1F90F8?ref_=ast_bln",
@@ -15954,13 +15933,6 @@
       "url": "https://www.amazon.com/stores/page/6241C611-5FEA-4D15-BA8A-C9C0CA6FC2EE",
       "bio": "MISSION is the leading authority on heat health and performance, offering a comprehensive head-to-toe system of cooling and heat-relief innovations.\n\nWhether you're a gym junkie, a sports fanatic, a run-for-fun kind of person, or an explorer of the great outdoors, MISSION has got your back! Our hats, towels, gaiters, breathable socks, and underwear provide cooling and comfort precisely when you need it.",
       "image": "https://levanta-public.s3.amazonaws.com/cUnKapVNC9iUdfTyQw"
-    },
-    {
-      "id": "f87f7c50-6a7b-4b89-8dbd-c90ffd07cc37",
-      "name": "BAR5F",
-      "url": "",
-      "bio": "BAR5F is a New Jersey manufacturer — the only U.S. brand offering validated food-contact spray and dispensing bottles with permanent bottle identity and supporting documentation. Our bottles are made from non-toxic, food-grade compliant resin — free from bisphenols, phthalates, heavy metals and PFAS. We pair them with food-grade caps and sprayers for food, plants and personal care, or bleach- and chemical-resistant sprayers for everyday cleaning and tough jobs.",
-      "image": "https://levanta-public.s3.amazonaws.com/vCCLCHKtdKJjcKBtXD"
     },
     {
       "id": "f88bd84d-1a23-413a-9890-37436ab335d2",
@@ -16279,7 +16251,7 @@
     },
     {
       "id": "fcf62401-d308-406e-9bcc-cd9cb55c2a79",
-      "name": "Spa Luxetique",
+      "name": "Spa Luxetique-GV",
       "url": "",
       "bio": "We’re Spa Luxetique, creators of thoughtfully crafted luxury bath & self-care products! Over 1,000,000 units sold on Amazon, loved by 1,000,000+ users, with 100k+ reviews and a steady 4.6+ star rating. Popular in 100+ countries, earning 100MM+ views across TikTok, Instagram and YouTube.\nWe’re actively seeking long-term creator partners. Qualified creators get free samples, exclusive custom commissions and performance incentives to boost your earnings. Reach out to collaborate!",
       "image": "https://levanta-public.s3.amazonaws.com/6xZfZupqDUmq2VPIh3"
